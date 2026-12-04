@@ -15,7 +15,7 @@ permalink: /teaching/
 - <a href="https://sswu-prism-lab.github.io/slides/notes/introduction-to-ai-convergence-2027/" target="_blank"><span class="i18n-en">Notes & Exams</span><span class="i18n-ko">강의노트 및 시험</span></a>
 - <span class="i18n-en">This course was formerly titled *Introduction to Brain and Cognitive Science* (Fall 2024).</span><span class="i18n-ko">이 과목은 이전에 *Introduction to Brain and Cognitive Science*(뇌·인지과학개론)라는 이름이었습니다 (2024년 가을).</span>
 
-### <span class="i18n-en">Mathematics for Artificial Intelligence</span><span class="i18n-ko">인공지능수학</span> (LH002500 @ <span class="i18n-en">Fall 2024</span><span class="i18n-ko">2024년 가을</span>)
+### <span class="i18n-en">Mathematics for Artificial Intelligence</span><span class="i18n-ko">인공지능수학</span> (LH002500 @ <span class="i18n-en">Fall 2025</span><span class="i18n-ko">2025년 가을</span>)
 - <a href="https://sswu-prism-lab.github.io/slides/mathematics-for-artificial-intelligence-2027/" target="_blank"><span class="i18n-en">Slides</span><span class="i18n-ko">강의 슬라이드</span></a>
 - <a href="https://sswu-prism-lab.github.io/slides/notes/mathematics-for-artificial-intelligence-2027/" target="_blank"><span class="i18n-en">Notes & Exams</span><span class="i18n-ko">강의노트 및 시험</span></a>
 
