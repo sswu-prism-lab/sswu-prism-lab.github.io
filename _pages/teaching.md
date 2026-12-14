@@ -6,6 +6,10 @@ sitemap: false
 permalink: /teaching/
 ---
 
+### <span class="i18n-en">Advanced Deep Learning (In Preparation)</span><span class="i18n-ko">고급딥러닝(준비중)</span>
+- <a href="https://sswu-prism-lab.github.io/slides/theoretical-background-of-deep-learning-2027/" target="_blank"><span class="i18n-en">Slides</span><span class="i18n-ko">강의 슬라이드</span></a>
+- <a href="https://sswu-prism-lab.github.io/slides/notes/dlbook/" target="_blank"><span class="i18n-en">Textbook</span><span class="i18n-ko">교재</span></a>
+
 ### <span class="i18n-en">Advanced Machine Learning</span><span class="i18n-ko">고급기계학습</span> (LH002800 @ <span class="i18n-en">Spring 2027, Spring 2025</span><span class="i18n-ko">2027년 봄, 2025년 봄</span>)
 - <a href="https://sswu-prism-lab.github.io/slides/advanced-machine-learning-2027/" target="_blank"><span class="i18n-en">Slides</span><span class="i18n-ko">강의 슬라이드</span></a>
 - <a href="https://sswu-prism-lab.github.io/slides/notes/advanced-machine-learning-2027/" target="_blank"><span class="i18n-en">Notes & Exams</span><span class="i18n-ko">강의노트 및 시험</span></a>
