@@ -53,7 +53,7 @@ html[data-theme="dark"] .logo-dark { display: inline; }
   <p style="margin-bottom: 8px;"><span class="i18n-en">All positions are currently filled. New openings will be announced here:</span><span class="i18n-ko">현재 모든 자리가 충원되었습니다. 새로운 모집이 있으면 이곳에 공지하겠습니다:</span></p>
   <ul style="margin-bottom: 0; padding-left: 20px;">
     <!-- 박사/석사 과정 파트 취소선 적용 -->
-    <li><del><strong><span class="i18n-en">Prospective Ph.D./Master Student: 2 (All openings have been filled.)</span><span class="i18n-ko">박사/석사 과정 지원자: 2 (모든 인원이 충원되었습니다.)</span></strong>
+    <li><del><strong><span class="i18n-en">Prospective Ph.D./Master Student: 3 (All openings have been filled.)</span><span class="i18n-ko">박사/석사 과정 지원자: 3 (모든 인원이 충원되었습니다.)</span></strong>
       <ul style="margin-top: 5px; margin-bottom: 0; padding-left: 20px; list-style-type: circle;">
         <li><span class="i18n-en">Topic: Biomedical data representation and/or statistical deep learning</span><span class="i18n-ko">주제: 생체의학 데이터 표현 및/또는 통계적 딥러닝</span></li>
         <li><span class="i18n-en">Required: Experience with PyTorch</span><span class="i18n-ko">필수: PyTorch 사용 경험</span></li>
