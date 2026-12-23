@@ -8,6 +8,8 @@ permalink: /publications/
 
 # <span class="i18n-en">Publications</span><span class="i18n-ko">논문</span>
 
+<a href="{{ site.url }}{{ site.baseurl }}/paper-status" style="display:inline-block;margin:4px 0 8px;padding:7px 18px;border-radius:999px;background:#5b21b6;color:#fff;font-size:14px;font-weight:600"><span class="i18n-en">Go to the paper status board →</span><span class="i18n-ko">논문 현황 보드 바로가기 →</span></a>
+
 ## <span class="i18n-en">Highlights</span><span class="i18n-ko">주요 논문</span>
 
 **<span class="i18n-en">At the end of this page, you can find the [full list of publications, proceedings, and patents](#publications-and-proceedings).</span><span class="i18n-ko">이 페이지 하단에서 [논문·학술대회 논문·특허 전체 목록](#publications-and-proceedings)을 확인할 수 있습니다.</span>**
