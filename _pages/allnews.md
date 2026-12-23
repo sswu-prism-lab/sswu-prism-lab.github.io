@@ -12,7 +12,7 @@ permalink: /allnews.html
 <div class="news-item" style="text-align: justify; margin-bottom: 20px;">
   
   <span style="font-size: 1.2em; font-weight: bold;">
-    {{ article.date }}
+    {% include news-date.html date=article.date %}
   </span>
   <br>
   

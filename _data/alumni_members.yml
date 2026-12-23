@@ -4,13 +4,12 @@
   duration_ko: PRISM Lab 소속 2024 - 2026
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20231333@sungshin.ac.kr
   number_educ: 2
   education1: Major in Artificial Intelligence
   education1_ko: 인공지능 전공
   education2: Imaging genetics, self-supervised learning
   education2_ko: 영상 유전체학, 자기지도 학습
-  performance: One presented domestic conference (win the poster award) and one SCIE journal (under review)
+  performance: One presented domestic conference (won the poster award) and one SCIE journal (under review)
   performance_ko: 국내 학회 1편 발표 (포스터상 수상), SCIE 저널 1편 심사 중
 
 - name: Jiho Lee (이지호)
@@ -19,10 +18,9 @@
   duration_ko: PRISM Lab 소속 2026
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20231414@sungshin.ac.kr
   number_educ: 1
   education1: Imaging genetics, graphical model
-  performance: One presented domestic conference (win the poster award)
+  performance: One presented domestic conference (won the poster award)
   performance_ko: 국내 학회 1편 발표 (포스터상 수상)
 
 - name: Yoonkyeong Kang (강윤경)
@@ -31,7 +29,6 @@
   duration_ko: PRISM Lab 소속 2025 - 2026
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20220363@sungshin.ac.kr
   number_educ: 1
   education1: Biosignal representation, topological deep learning
   performance: One presented top-tier CS Conference and one SCIE journal (under review)
@@ -43,10 +40,9 @@
   duration_ko: PRISM Lab 소속 2023 - 2026
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20220363@sungshin.ac.kr
   number_educ: 1
   education1: Biosignal representation, topological deep learning
-  performance: One published SCIE journal, two SCIE journals (under review), and one presented domestic conference (win the poster award)
+  performance: One published SCIE journal, two SCIE journals (under review), and one presented domestic conference (won the poster award)
   performance_ko: SCIE 저널 1편 게재, SCIE 저널 2편 심사 중, 국내 학회 1편 발표 (포스터상 수상)
 
 - name: Minseo Cho (조민서)
@@ -55,7 +51,6 @@
   duration_ko: PRISM Lab 소속 2024 - 2026
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20211404@sungshin.ac.kr
   number_educ: 1
   education1: Imaging genetics, computer vision
   performance: One presented top-tier CS conference, two SCIE journals (under review), and one presented domestic conference
@@ -67,7 +62,6 @@
   duration_ko: PRISM Lab 소속 2024 - 2026
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20221633@sungshin.ac.kr
   number_educ: 1
   education1: Imaging genetics, computer vision
   performance: One presented top-tier CS conference, two SCIE journals (under review), and one presented domestic conference

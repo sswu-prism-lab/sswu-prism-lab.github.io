@@ -84,6 +84,7 @@ MANUAL_ENTRIES = [
       "date": "July 11 - July 15, 2027",
       "place": "Singapore",
       "deadline_utc": "TBD",
+      "conf_end_utc": "2027-07-15T23:59:59Z",
       "tag": "BIO"
     },
    {
@@ -92,7 +93,8 @@ MANUAL_ENTRIES = [
      "link": "https://signalprocessingsociety.org/events/2027-ieee-24th-international-symposium-biomedical-imaging-isbi",
      "date": "May 25 - May 28, 2027",
      "place": "Lausanne, Switzerland",
-     "deadline_utc": "TBD",
+     "deadline_utc": "2026-11-02T14:59:59Z",
+     "conf_end_utc": "2027-05-28T23:59:59Z",
      "tag": "BIO"
    },
    {
@@ -101,7 +103,8 @@ MANUAL_ENTRIES = [
      "link": "https://www.mva-org.jp/mva2027/",
      "date": "May 12 - May 14, 2027",
      "place": "Kyushu University, Fukuoka, Japan",
-     "deadline_utc": "2027-01-15T11:59:59",
+     "deadline_utc": "2027-01-14T14:59:59Z",  # 1월 14일 23:59 JST/KST
+     "conf_end_utc": "2027-05-14T23:59:59Z",
      "tag": ["CV", "AI"]
    },
     # 예시:
@@ -405,6 +408,9 @@ def main():
     # 마감일이 가까운 순으로 정렬
     results.sort(key=lambda r: r["deadline_utc"])
 
+    # 데드라인 페이지의 "마지막 데이터 업데이트"에 표시되는 날짜 (KST)
+    updated_kst = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+
     header = (
         "# _data/deadlines.yml\n"
         "# 이 파일은 scripts/update_deadlines.py 에 의해 자동으로 생성됩니다.\n"
@@ -413,7 +419,7 @@ def main():
     )
 
     yaml_body = yaml.safe_dump(
-        results, allow_unicode=True, sort_keys=False, default_flow_style=False
+        {"updated": updated_kst, "conferences": results}, allow_unicode=True, sort_keys=False, default_flow_style=False
     )
 
     OUTPUT_PATH.write_text(header + yaml_body, encoding="utf-8")

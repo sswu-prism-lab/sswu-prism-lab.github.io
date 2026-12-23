@@ -76,7 +76,7 @@ html[data-theme="dark"] .logo-dark { display: inline; }
 
 <div class="i18n-en" markdown="1">
 
-In recent, machine learning and deep learning frameworks have become de facto standards in diverse fields, e.g., computer vision, natural language processing, and healthcare, thanks to their unprecedented caliber in data representation. Inter alia, biomedical tasks performed by experts are time-consuming and expensive per se; hence many pioneering studies tried to revolutionize the domain of biomedical artificial intelignece by enjoying the recent advancements of machine learning and deep learning. Nevertheless, room for improvement still exists, especially in the data-oriented viewpoint. 
+In recent years, machine learning and deep learning frameworks have become de facto standards in diverse fields, e.g., computer vision, natural language processing, and healthcare, thanks to their unprecedented caliber in data representation. Inter alia, biomedical tasks performed by experts are time-consuming and expensive per se; hence many pioneering studies tried to revolutionize the domain of biomedical artificial intelligence by enjoying the recent advancements of machine learning and deep learning. Nevertheless, room for improvement still exists, especially in the data-oriented viewpoint. 
 
 Our research addresses fundamental problems in developing theoretically sound representation learning algorithms and frameworks for various data modalities such as image, signal, graph, and table in the biomedical artificial intelligence field.
 
