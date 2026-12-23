@@ -119,6 +119,9 @@ Our research addresses fundamental problems in developing theoretically sound re
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide10.png" alt="Slide 10" />
         </div>
         <div class="item">
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide11.png" alt="Slide 11" />
+        </div>
+        <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide6.png" alt="Slide 6" />
         </div>
         <div class="item">
