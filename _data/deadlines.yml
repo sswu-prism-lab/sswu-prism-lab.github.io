@@ -1,20 +1,10 @@
 # _data/deadlines.yml
 # 이 파일은 scripts/update_deadlines.py 에 의해 자동으로 생성됩니다.
-# 마지막 자동 갱신: 2026-12-22 22:54 UTC
+# 마지막 자동 갱신: 2026-12-23 22:46 UTC
 # 수동으로 편집한 내용은 다음 자동 실행 때 덮어써질 수 있습니다.
 
-updated: '2026-12-23'
+updated: '2026-12-24'
 conferences:
-- name: ICCV
-  full_name: IEEE International Conference on Computer Vision
-  link: https://iccv.thecvf.com/Conferences/2025
-  date: October 21-23, 2025
-  place: Honolulu, Hawaii (Hybrid)
-  deadline_utc: '2025-03-08T09:59:59Z'
-  conf_end_utc: '2025-10-23T23:59:59Z'
-  tag:
-  - CV
-  - AI
 - name: CogSci
   full_name: Annual Meeting of the Cognitive Science Society
   link: https://cognitivesciencesociety.org/cogsci-2026/
@@ -268,6 +258,16 @@ conferences:
   conf_end_utc: '2027-10-15T23:59:59Z'
   tag:
   - ML
+  - AI
+- name: ICCV
+  full_name: IEEE International Conference on Computer Vision
+  link: https://iccv.thecvf.com/Conferences/2027
+  date: October 5-7, 2027
+  place: Hong Kong, China
+  deadline_utc: '2027-03-12T11:59:59Z'
+  conf_end_utc: '2027-10-07T23:59:59Z'
+  tag:
+  - CV
   - AI
 - name: ICDM
   full_name: IEEE International Conference on Data Mining
