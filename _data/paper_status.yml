@@ -24,6 +24,11 @@
   venue: "Scientific Reports"
   type: journal
   status: submitted
+- title: "Brain-Age Pretraining in Cognitively Normal Subjects for EEG-Based Cognitive Disorder Classification"
+  authors: "W. Jung, C. Lee, W. Ko"
+  venue: "Biomedical Signal Processing and Control"
+  type: journal
+  status: submitted
 - title: "A Data-Centric Self-Supervised Learning for Phenotype–Genotype Relation Modeling via Deep Graph Neural Network Architecture"
   authors: "M. Cho* & C. Park*, Y. Kim, W. Jung, W. Ko"
   venue: "Cognitive Computation"
