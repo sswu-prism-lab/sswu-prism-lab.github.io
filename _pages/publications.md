@@ -29,7 +29,7 @@ permalink: /publications/
   <pubtit>{{ publi.title }}</pubtit>
   <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.image }}" class="img-responsive" width="33%" style="float: left; margin-right: 10px;" />
   <p><span class="i18n-en">{{ publi.description }}</span><span class="i18n-ko">{{ publi.description_ko }}</span></p>
-  <p><em>{{ publi.authors }}</em></p>
+  <p><em>{{ publi.authors | replace: "*", "&#42;" }}</em></p>
   <p><strong><a href="{{ publi.link.url }}">{{ publi.link.display }}</a></strong></p>
   <p class="text-danger"><strong> {{ publi.news1 }}</strong></p>
   <p> {{ publi.news2 }}</p>
@@ -59,7 +59,7 @@ permalink: /publications/
 
 <div style="text-align: justify; margin-bottom: 15px;">
   <strong>{{ publi.title }}</strong> <br />
-  <em>{{ publi.authors }} </em><br />
+  <em>{{ publi.authors | replace: "*", "&#42;" }} </em><br />
   <a href="{{ publi.link.url }}">{{ publi.link.display }}</a>
 </div>
 

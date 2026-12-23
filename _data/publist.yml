@@ -1,7 +1,7 @@
 - title: "Unsupervised Latent Context Representation of Electroencephalography for Label-Efficient Sleep Apnea Screening"
   image: dummy.png
   description: ""
-  authors: Y. Kang, C. Park, Y. Kim, W. Ko
+  authors: Y. Kang, C. Park, Y. Kim, & W. Ko†
   link:
     url: https://link.springer.com/chapter/10.1007/978-3-032-31404-8_19
     display: Proc. 28th International Conference on Pattern Recognition (ICPR2026)
@@ -11,7 +11,7 @@
   image: sac26.png
   description: "We design a novel graph neural network architecture and data-oriented self-supervised learning strategy for imaging genetics."
   description_ko: "영상유전학(imaging genetics)을 위한 새로운 그래프 신경망(GNN) 구조와 데이터 지향 자기지도학습 전략을 설계했습니다."
-  authors: C. Park* & M. Cho*, Y. Kim, W. Jung, W. Ko
+  authors: C. Park*, M. Cho*, Y. Kim, W. Jung, & W. Ko†
   link:
     url: https://dl.acm.org/doi/10.1145/3748522.3779733
     display: Proc. 41st ACM/SIGAPP Symposium on Applied Computing (SAC2026)
@@ -22,7 +22,7 @@
 - title: "SLEEP-SAFE: Self-supervised Learning for Estimating Electroencephalogram Patterns with Structural Analysis of Fatigue Evidence"
   image: dummy.png
   description: ""
-  authors: W. Ko, J. Choe, J. Kang
+  authors: W. Ko, J. Choe, & J. Kang†
   link:
     url: https://ieeexplore.ieee.org/document/10902181
     display: IEEE Access 13 (2025)
@@ -32,7 +32,7 @@
   image: tcyb25.png
   description: "We design a novel deep neural network architecture, adaptive layer normalization algorithm, and data-oriented self-supervised learning strategy for EEG analysis."
   description_ko: "EEG 분석을 위한 새로운 심층 신경망 구조, 적응형 계층 정규화(adaptive layer normalization) 알고리즘, 그리고 데이터 지향 자기지도학습 전략을 설계했습니다."
-  authors: W. Ko, S. Jeong, S.-K. Song, H.-I. Suk
+  authors: W. Ko, S. Jeong, S.-K. Song, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/10588965
     display: IEEE Transactions on Cybernetics 54, 11 (2024)
@@ -42,7 +42,7 @@
 - title: "Deep Efficient Continuous Manifold Learning for Time Series Modeling"
   image: dummy.png
   description: ""
-  authors: S. Jeong, W. Ko, A. W. Mulyadi, H.-I. Suk
+  authors: S. Jeong, W. Ko, A. W. Mulyadi, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/document/10266751
     display: IEEE Transactions on Pattern Analysis and Machine Intelligence 46, 1 (2024)
@@ -51,7 +51,7 @@
 - title: "Transitioning-aware Attention-based Deep Neural Network for Sleep Staging"
   image: dummy.png
   description: ""
-  authors: J. Phyo, W. Ko, E. Jeon, H.-I. Suk
+  authors: J. Phyo, W. Ko, E. Jeon, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/document/9877908
     display: IEEE Transactions on Cybernetics 53, 7 (2023)
@@ -60,7 +60,7 @@
 - title: "Mutual Information-driven Subject-invariant and Class-relevant Deep Representation Learning in BCI"
   image: dummy.png
   description: ""
-  authors: E. Jeon, W. Ko, J. S. Yoon, H.-I. Suk
+  authors: E. Jeon, W. Ko, J. S. Yoon, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/document/9508768
     display: IEEE Transactions on Neural Networks and Learning Systems 34, 2 (2023)
@@ -70,7 +70,7 @@
   image: tmi22.png
   description: "We design a deep generative-discriminative learning framework for modeling phenotype-genotype relations."
   description_ko: "표현형–유전형 관계를 모델링하기 위한 심층 생성–판별 학습(generative–discriminative learning) 프레임워크를 설계했습니다."
-  authors: W. Ko, W. Jung, E. Jeon, H.-I. Suk
+  authors: W. Ko, W. Jung, E. Jeon, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/document/9743914
     display: IEEE Transactions on Medical Imaging 41, 9 (2022)
@@ -80,7 +80,7 @@
 - title: "Semi-Supervised Generative and Discriminative Adversarial Learning for Motor Imagery-based Brain-Computer Interface"
   image: dummy.png
   description: ""
-  authors: W. Ko, E. Jeon, J. S. Yoon, H.-I. Suk
+  authors: W. Ko, E. Jeon, J. S. Yoon, & H.-I. Suk†
   link:
     url: https://www.nature.com/articles/s41598-022-08490-9
     display: Scientific Reports 12 (2022)
@@ -89,7 +89,7 @@
 - title: "EEG-Oriented Self-Supervised Learning and Cluster-Aware Adaptation"
   image: dummy.png
   description: ""
-  authors: W. Ko, H.-I. Suk
+  authors: W. Ko & H.-I. Suk†
   link:
     url: https://dl.acm.org/doi/abs/10.1145/3511808.3557589
     display: Proc. 31st ACM International Conference on Information and Knowledge Management (CIKM)
@@ -98,7 +98,7 @@
 - title: "Enhancing Contextual Encoding with Stage-Confusion and Stage-Transition Estimation for EEG-based Sleep Staging"
   image: dummy.png
   description: ""
-  authors: J. Phyo, W. Ko, E. Jeon, H.-I. Suk
+  authors: J. Phyo, W. Ko, E. Jeon, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/9746353
     display: Proc. 47th IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
@@ -107,7 +107,7 @@
 - title: "Continuous Riemannian Geometric Learning for Sleep Staging Classification"
   image: dummy.png
   description: ""
-  authors: S. Jeong, W. Ko, A. W. Mulyadi, H.-I. Suk
+  authors: S. Jeong, W. Ko, A. W. Mulyadi, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/9734855
     display: Proc. 10th International Winter Conference on Brain-Computer Interface (BCI)
@@ -117,7 +117,7 @@
   image: tii22.png
   description: "We devise a reinforcement learning algorithm for representing spontaneously generated EEG signals."
   description_ko: "자발적으로 생성되는 EEG 신호를 표현하기 위한 강화학습 알고리즘을 고안했습니다."
-  authors: W. Ko, E. Jeon, H.-I. Suk
+  authors: W. Ko, E. Jeon, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/9293035
     display: IEEE Transactions on Industrial Informatics 18, 3 (2022)
@@ -127,7 +127,7 @@
 - title: "ENGINE: Enhancing Neuroimaging and Genetic Information by Neural Embedding"
   image: dummy.png
   description: ""
-  authors: W. Ko, W. Jung, A. W. Mulyadi, E. Jeon, H.-I. Suk
+  authors: W. Ko, W. Jung, A. W. Mulyadi, E. Jeon, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/9679140
     display: Proc. 21st IEEE International Conference on Data Mining (ICDM)
@@ -136,7 +136,7 @@
 - title: "Spectro-Spatio-Temporal EEG Representation Learning for Imagined Speech Recognition"
   image: dummy.png
   description: ""
-  authors: W. Ko, E. Jeon, H.-I. Suk
+  authors: W. Ko, E. Jeon, & H.-I. Suk†
   link:
     url: https://link.springer.com/chapter/10.1007/978-3-031-02444-3_25
     display: Proc. 6th Asian Conference on Pattern Recognition (ACPR)
@@ -145,7 +145,7 @@
 - title: "Fine-grained Temporal Attention Network for EEG-based Seizure Detection"
   image: dummy.png
   description: ""
-  authors: S. Jeong, E. Jeon, W. Ko, H.-I. Suk
+  authors: S. Jeong, E. Jeon, W. Ko, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/9385307
     display: Proc. 9th International Winter Conference on Brain-Computer Interface (BCI)
@@ -154,7 +154,7 @@
 - title: "A Survey on Deep Learning-based Short/Zero-calibration Approaches for EEG-based Brain-Computer Interfaces"
   image: dummy.png
   description: ""
-  authors: W. Ko* & E. Jeon*, S. Jeong, J. Phyo, H.-I. Suk
+  authors: W. Ko*, E. Jeon*, S. Jeong, J. Phyo, & H.-I. Suk†
   link:
     url: https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2021.643386/full
     display: Frontiers in Human Neuroscience 15 (2021)
@@ -163,7 +163,7 @@
 - title: "Electrophysiological Decoding of Spatial and Color Processing in Human Prefrontal Cortex"
   image: dummy.png
   description: ""
-  authors: B.-K. Min, H.-S. Kim, W. Ko, M.-H. Ahn, H.-I. Suk, D. Pantazis, R. T. Knight
+  authors: B.-K. Min, H.-S. Kim, W. Ko, M.-H. Ahn, H.-I. Suk, D. Pantazis, & R. T. Knight†
   link:
     url: https://www.sciencedirect.com/science/article/pii/S1053811921004420?via%3Dihub
     display: NeuroImage 237 (2021)
@@ -173,7 +173,7 @@
   image: neuroimage21.png
   description: "We devise a reinforcement learning algorithm for automatically selecting important brain regions for neurodegenerative disease diagnosis."
   description_ko: "신경퇴행성 질환 진단을 위해 중요한 뇌 영역을 자동으로 선택하는 강화학습 알고리즘을 고안했습니다."
-  authors: J. Lee* & W. Ko*, E. Kang, H.-I. Suk
+  authors: J. Lee*, W. Ko*, E. Kang, & H.-I. Suk†
   link:
     url: https://www.sciencedirect.com/science/article/pii/S1053811921003256
     display: NeuroImage 236 (2021)
@@ -184,7 +184,7 @@
   image: cim21.png
   description: "We design a robust deep neural network architecture for various EEG paradigms."
   description_ko: "다양한 EEG 패러다임에 강건한 심층 신경망 구조를 설계했습니다."
-  authors: W. Ko, E. Jeon, S. Jeong, H.-I. Suk
+  authors: W. Ko, E. Jeon, S. Jeong, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/9403717
     display: IEEE Computational Intelligence Magazine 16 (2021)
@@ -194,7 +194,7 @@
 - title: "VIGNet: A Deep Convolutional Neural Network for EEG-based Driver Vigilance Estimation"
   image: dummy.png
   description: ""
-  authors: W. Ko, K. Oh, E. Jeon, H.-I. Suk
+  authors: W. Ko, K. Oh, E. Jeon, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/9061668
     display: Proc. 8th International Winter Conference on Brain-Computer Interface (BCI)
@@ -203,7 +203,7 @@
 - title: "Domain Adaptation with Source Selection for Motor-Imagery based BCI"
   image: dummy.png
   description: ""
-  authors: E. Jeon, W. Ko, H.-I. Suk
+  authors: E. Jeon, W. Ko, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/8737340
     display: Proc. 7th International Winter Conference on Brain-Computer Interface (BCI)
@@ -212,7 +212,7 @@
 - title: "Semi-Supervised Deep Adversarial Learning for Brain-Computer Interface"
   image: dummy.png
   description: ""
-  authors: W. Ko, E. Jeon, J. Lee, H.-I. Suk
+  authors: W. Ko, E. Jeon, J. Lee, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/abstract/document/8737345
     display: Proc. 7th International Winter Conference on Brain-Computer Interface (BCI)
@@ -221,7 +221,7 @@
 - title: "Deep Recurrent Spatio-Temporal Neural Network for Motor Imagery based BCI"
   image: dummy.png
   description: ""
-  authors: W. Ko, J. S. Yoon, E. Kang, E. Jun, J.-S. Choi, H.-I. Suk
+  authors: W. Ko, J. S. Yoon, E. Kang, E. Jun, J.-S. Choi, & H.-I. Suk†
   link:
     url: https://ieeexplore.ieee.org/document/8311535
     display: Proc. 6th International Winter Conference on Brain-Computer Interface (BCI)
