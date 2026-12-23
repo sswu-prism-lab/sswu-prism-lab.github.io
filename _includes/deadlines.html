@@ -1,12 +1,12 @@
 <div id="deadlines-wrap">
 
   <p class="deadlines-updated">
-    <span class="i18n-en">Last data update:</span><span class="i18n-ko">마지막 데이터 업데이트:</span> {{ site.time | date: "%Y-%m-%d" }} <span class="i18n-en">(Automatic renewal everyday · </span><span class="i18n-ko">(매일 자동 갱신 · </span><a href="https://github.com/ccfddl/ccf-deadlines" target="_blank" rel="noopener">ccf-deadlines</a><span class="i18n-en"> data-based)</span><span class="i18n-ko"> 데이터 기반)</span>
+    <span class="i18n-en">Last data update:</span><span class="i18n-ko">마지막 데이터 업데이트:</span> {{ site.data.deadlines.updated }} <span class="i18n-en">(Updated automatically every day · based on </span><span class="i18n-ko">(매일 자동 갱신 · </span><a href="https://github.com/ccfddl/ccf-deadlines" target="_blank" rel="noopener">ccf-deadlines</a><span class="i18n-en"> data)</span><span class="i18n-ko"> 데이터 기반)</span>
   </p>
 
   <div class="deadlines-filters">
     <button class="deadlines-filter-btn active" data-tag="all"><span class="i18n-en">All</span><span class="i18n-ko">전체</span></button>
-    {% assign tags = site.data.deadlines | map: "tag" | flatten | uniq | sort %}
+    {% assign tags = site.data.deadlines.conferences | map: "tag" | flatten | uniq | sort %}
     {% for tag in tags %}
       <button class="deadlines-filter-btn" data-tag="{{ tag }}">{{ tag }}</button>
     {% endfor %}
@@ -34,7 +34,7 @@
   <!-- 카드는 처음엔 전부 여기 안에서 생성된 뒤, 스크립트가 상태(마감/학회 종료 여부)를 계산해서
        위 세 섹션 중 알맞은 곳으로 옮겨줍니다. -->
   <div id="deadlines-grid-source" style="display:none;">
-    {% for conf in site.data.deadlines %}
+    {% for conf in site.data.deadlines.conferences %}
     <div class="deadlines-card-col" data-tag="{{ conf.tag | join: ' ' }}">
       <div class="deadlines-card" data-deadline="{{ conf.deadline_utc }}" data-conf-end="{{ conf.conf_end_utc }}">
         <div class="deadlines-card-bar"></div>
@@ -348,13 +348,15 @@ html[data-theme="dark"] .deadlines-status-badge { background: #4a3a12; color: #f
   function T(en, ko) { return currentLang() === "ko" ? ko : en; }
   function formatDate(d) {
     if (currentLang() === "ko") {
+      // 방문자의 시간대와 관계없이 항상 KST(UTC+9)로 표시
+      var k = new Date(d.getTime() + 9 * 60 * 60 * 1000);
       var pad = function (n) { return (n < 10 ? "0" : "") + n; };
-      var h = d.getHours(), ampm = h >= 12 ? "PM" : "AM", h12 = h % 12; if (h12 === 0) h12 = 12;
-      return d.getFullYear() + "년 " + (d.getMonth() + 1) + "월 " + d.getDate() + "일 " + pad(h12) + ":" + pad(d.getMinutes()) + " " + ampm;
+      var h = k.getUTCHours(), ampm = h >= 12 ? "PM" : "AM", h12 = h % 12; if (h12 === 0) h12 = 12;
+      return k.getUTCFullYear() + "년 " + (k.getUTCMonth() + 1) + "월 " + k.getUTCDate() + "일 " + pad(h12) + ":" + pad(k.getUTCMinutes()) + " " + ampm;
     }
     return d.toLocaleString("en-US", {
       year: "numeric", month: "short", day: "numeric",
-      hour: "2-digit", minute: "2-digit"
+      hour: "2-digit", minute: "2-digit", timeZone: "Asia/Seoul"
     });
   }
 

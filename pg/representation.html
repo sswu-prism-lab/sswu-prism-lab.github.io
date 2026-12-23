@@ -780,7 +780,7 @@ function render() {
 
 /* ---------- NN training loop ---------- */
 function setTrainBtn() {
-  $('nTrain').innerHTML = nnRun ? '&#9208; Pause' : '&#9654; Train';
+  $('nTrain').innerHTML = nnRun ? L('&#9208; Pause', '&#9208; 일시정지') : L('&#9654; Train', '&#9654; 학습');
 }
 function nnLoop() {
   if (!nnRun) return;
@@ -882,7 +882,7 @@ window.addEventListener('load', tryMath);
 wire();
 newData();
 window.__onTheme = function(){ render(); };
-window.__onLang = function(){ render(); };
+window.__onLang = function(){ setTrainBtn(); render(); };
 render();
 
 </script>

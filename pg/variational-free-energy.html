@@ -168,7 +168,7 @@ canvas { display:block; width:100%; }
       <div class="grp-t"><span class="i18n-en">Temperature</span><span class="i18n-ko">온도</span></div>
       <label class="sl"><span><span class="i18n-en">T (entropy weight)</span><span class="i18n-ko">T (엔트로피 가중치)</span> <b id="tV" class="val">1.00</b></span>
         <input type="range" id="tS" min="0.05" max="3.0" step="0.05" value="1.0"></label>
-      <p class="hint"><span class="i18n-en">Low T → energy wins (q collapses). High T → entropy wins (q spreads). Same knob as β in a β-VAE.</span><span class="i18n-ko">낮은 T → 에너지 우세 (q 붕괴). 높은 T → 엔트로피 우세 (q 확산). β-VAE의 β와 같은 조절값입니다.</span></p>
+      <p class="hint"><span class="i18n-en">Low T → energy wins (q contracts). High T → entropy wins (q spreads). Same knob as β in a β-VAE.</span><span class="i18n-ko">낮은 T → 에너지 우세 (q 수축). 높은 T → 엔트로피 우세 (q 확산). β-VAE의 β와 같은 조절값입니다.</span></p>
     </div>
 
     <div class="grp">
@@ -246,8 +246,8 @@ canvas { display:block; width:100%; }
       <summary><span class="i18n-en">What to watch</span><span class="i18n-ko">관찰 포인트</span></summary>
       <div class="fold-body">
         <ol>
-          <li><span class="i18n-en"><b>Low T</b>: F is dominated by ⟨E⟩. The posterior <b>collapses</b> to the deepest well and shrinks to a sharp point estimate — the same posterior collapse a β-VAE suffers when the reconstruction term overwhelms the prior.</span><span class="i18n-ko"><b>낮은 T</b>: F는 ⟨E⟩가 지배합니다. 사후분포는 가장 깊은 우물로 <b>붕괴</b>하며 날카로운 점추정으로 수축합니다 — 재구성 항이 사전분포를 압도할 때 β-VAE가 겪는 사후 붕괴와 동일합니다.</span></li>
-          <li><span class="i18n-en"><b>High T</b>: the entropy term wins, so q <b>spreads wide</b> — a broad, uncertain posterior, exactly like the KL-to-prior term dominating in a β-VAE with large β.</span><span class="i18n-ko"><b>높은 T</b>: 엔트로피 항이 우세하여 q가 <b>넓게 퍼집니다</b> — 넓고 불확실한 사후분포로, β가 큰 β-VAE에서 사전분포로의 KL 항이 지배하는 상황과 정확히 같습니다.</span></li>
+          <li><span class="i18n-en"><b>Low T</b>: F is dominated by ⟨E⟩. The posterior <b>contracts</b> onto the deepest well and shrinks to a sharp point estimate — like a β-VAE with small β, where reconstruction dominates and the KL term barely regularizes q.</span><span class="i18n-ko"><b>낮은 T</b>: F는 ⟨E⟩가 지배합니다. 사후분포는 가장 깊은 우물로 <b>수축</b>하며 날카로운 점추정에 가까워집니다 — β가 작은 β-VAE에서 재구성 항이 우세하고 KL 항이 q를 거의 규제하지 못하는 상황과 같습니다.</span></li>
+          <li><span class="i18n-en"><b>High T</b>: the entropy term wins, so q <b>spreads wide</b> — a broad, uncertain posterior, exactly like the KL-to-prior term dominating in a β-VAE with large β. In a VAE, this is the regime where posterior collapse (q ≈ prior) can occur.</span><span class="i18n-ko"><b>높은 T</b>: 엔트로피 항이 우세하여 q가 <b>넓게 퍼집니다</b> — 넓고 불확실한 사후분포로, β가 큰 β-VAE에서 사전분포로의 KL 항이 지배하는 상황과 정확히 같습니다. VAE에서 q가 사전분포와 거의 같아지는 사후 붕괴(posterior collapse)는 이 영역에서 일어날 수 있습니다.</span></li>
           <li><span class="i18n-en">On the <b>double well</b>, sweep T down: past a <b>critical temperature</b> the broad symmetric solution splits and μ slides off-center into one well — a <b>spontaneous symmetry breaking / phase transition</b>. Above it, the symmetric broad q is the free-energy minimum; below it, symmetry breaks.</span><span class="i18n-ko"><b>이중 우물</b>에서 T를 낮춰 보세요: <b>임계 온도</b>를 지나면 넓은 대칭 해가 갈라지며 μ가 중심에서 벗어나 한쪽 우물로 미끄러집니다 — <b>자발적 대칭 깨짐 / 상전이</b>입니다. 그 위에서는 대칭적인 넓은 q가 자유 에너지 최소이고, 그 아래에서는 대칭이 깨집니다.</span></li>
           <li><span class="i18n-en"><b>Connection to the ELBO</b>: maximizing the ELBO <b>is</b> minimizing this variational free energy. ⟨E⟩ ↔ reconstruction, T·S ↔ the KL/entropy regularizer, and T ↔ β. The physics and the VAE objective are the same equation.</span><span class="i18n-ko"><b>ELBO와의 연결</b>: ELBO를 최대화하는 것은 <b>곧</b> 이 변분 자유 에너지를 최소화하는 것입니다. ⟨E⟩ ↔ 재구성, T·S ↔ KL/엔트로피 정규화, T ↔ β. 물리학과 VAE 목적함수는 같은 방정식입니다.</span></li>
         </ol>

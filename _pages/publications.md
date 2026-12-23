@@ -53,6 +53,7 @@ permalink: /publications/
 <p> &nbsp; </p>
 
 ## <span class="i18n-en">Publications and Proceedings</span><span class="i18n-ko">논문 및 학술대회 논문</span>
+{: #publications-and-proceedings}
 
 {% for publi in site.data.publist %}
 

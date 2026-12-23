@@ -1,9 +1,9 @@
 - date: 14, December, 2026
-  headline: Chaeline attended the 18th Asian Conference on Computer Vision held in Osaka, Japan, and enjoyed a nice time. ![Image](/images/newspic/newspic10.jpeg){:class="img-responsive"}
+  headline: Chaelin attended the 18th Asian Conference on Computer Vision held in Osaka, Japan, and enjoyed a nice time. ![Image](/images/newspic/newspic10.jpeg){:class="img-responsive"}
   headline_ko: 채린이 일본, 오사카에서 열린 the 18th Asian Conference on Computer Vision에 참석하여 멋진 시간을 보냈습니다. ![Image](/images/newspic/newspic10.jpeg){:class="img-responsive"}
 
 - date: 5, December, 2026
-  headline: Chaelin was awarded an "Bronze Prize" at the 2026 IEEE Seoul Section Student Paper Contest. ![Image](/images/newspic/newspic9.jpeg){:class="img-responsive"}
+  headline: Chaelin was awarded a "Bronze Prize" at the 2026 IEEE Seoul Section Student Paper Contest. ![Image](/images/newspic/newspic9.jpeg){:class="img-responsive"}
   headline_ko: 채린이 2026 IEEE Seoul Section Student Paper Contest에서 동상을 수상했습니다. ![Image](/images/newspic/newspic9.jpeg){:class="img-responsive"}
 
 - date: 17, August, 2026
@@ -11,8 +11,8 @@
   headline_ko: 윤경과 연지가 프랑스, 리옹에서 열린 the 28th International Conference on Pattern Recognition에 참석하여 멋진 시간을 보냈습니다. ![Image](/images/newspic/newspic8.jpeg){:class="img-responsive"}
 
 - date: 5, August, 2026
-  headline: Eunhye, Jiho, and Prof. Ko were awarded an "Best Paper Award," "Encouragement Award," and "Excellence Award," respectively at the 2026 Korea Computer Congress. ![Image](/images/newspic/newspic7.jpeg){:class="img-responsive"}
-  headline_ko: 은혜, 지호, 고원준 교수님이 각각 2025 Korea Computer Congress 최우수상, 장려상, 우수상을 수상했습니다. ![Image](/images/newspic/newspic7.jpeg){:class="img-responsive"}
+  headline: Eunhye, Jiho, and Prof. Ko were awarded the "Best Paper Award," "Encouragement Award," and "Excellence Award," respectively, at the 2026 Korea Computer Congress. ![Image](/images/newspic/newspic7.jpeg){:class="img-responsive"}
+  headline_ko: 은혜, 지호, 고원준 교수님이 각각 2026 Korea Computer Congress 최우수상, 장려상, 우수상을 수상했습니다. ![Image](/images/newspic/newspic7.jpeg){:class="img-responsive"}
 
 - date: 10, July, 2026
   headline: Chaeyoung and Eunhye attended the 18th International Conference on Future Information and Communication Engineering held in Sapporo, Japan, and enjoyed a joyful time. ![Image](/images/newspic/newspic6.jpeg){:class="img-responsive"}
@@ -36,7 +36,7 @@
 
 - date: 2, April, 2026
   headline: Two patent applications, Yeonji’s “자가지도학습모델을 이용한 원발불명암 진단 방법” and Yoonkyeong’s “비지도 학습 기반 수면 무호흡 판별 방법,” have been filed.
-  headline_ko: 연지의 “자가지도학습모델을 이용한 원발불명암 진단 방법”과 윤경의 “비지도 학습 기반 수면 무호흡 판별 방법,” 두 건의 특허가 출원되었습니다.
+  headline_ko: 연지의 “자가지도학습모델을 이용한 원발불명암 진단 방법”과 윤경의 “비지도 학습 기반 수면 무호흡 판별 방법” 두 건의 특허가 출원되었습니다.
 
 - date: 1, April, 2026
   headline: Yoonkyeong's work on "Unsupervised Latent Context Representation of Electroencephalography for Label-Efficient Sleep Apnea Screening" has been accepted for presentation at International Conference on Pattern Recognition. We are going to Lyon, France. Bonjour!
@@ -67,8 +67,8 @@
   headline_ko: 정원의 특허 “뇌전도 신호를 이용한 자기지도학습 기반 피로 상태 추정 학습 모델 구축 방법 및 이를 이용한 피로 상태 추정 장치”가 출원되었습니다.
 
 - date: 24, November, 2025
-  headline: Chanmi and Minseo's work on "A Novel Self-Supervised Learning Framework for Pattern Recognition of Neurodegenerative Disease via Graph-based Phenotype-Genotype Relation Modeling" has been accepted for presentation at ACM/SIGAPP Symposium on Applied Computing. We are going to Thessaloniki, Greece. Γεια!
-  headline_ko: 찬미와 민서의 논문 "A Novel Self-Supervised Learning Framework for Pattern Recognition of Neurodegenerative Disease via Graph-based Phenotype-Genotype Relation Modeling"이 ACM/SIGAPP Symposium on Applied Computing에서 발표 논문으로 채택되었습니다. 그리스, 테살로니키로 갑니다. Γεια!
+  headline: Chanmi and Minseo's work on "A Novel Self-Supervised Deep Learning Framework for Pattern Recognition of Neurodegenerative Disease via Graph-based Phenotype-Genotype Relation Modeling" has been accepted for presentation at ACM/SIGAPP Symposium on Applied Computing. We are going to Thessaloniki, Greece. Γεια!
+  headline_ko: 찬미와 민서의 논문 "A Novel Self-Supervised Deep Learning Framework for Pattern Recognition of Neurodegenerative Disease via Graph-based Phenotype-Genotype Relation Modeling"이 ACM/SIGAPP Symposium on Applied Computing에서 발표 논문으로 채택되었습니다. 그리스, 테살로니키로 갑니다. Γεια!
 
 - date: 2, August, 2025
   headline: Jeongwon and Chaeyoung were awarded an "Encouragement Award" at the 2025 Korea Computer Congress. ![Image](/images/newspic/newspic1.jpg){:class="img-responsive"}
@@ -83,19 +83,19 @@
   headline_ko: 저희 구성원 모두가 제주도에서 열린 2025 Korea Computer Congress에 참석하여 뜻깊은 시간을 보냈습니다. ![Image](/images/newspic/newspic3.png){:class="img-responsive"}
 
 - date: 26, February, 2025
-  headline: Prof. Ko has been awarded research grant under the New Basic Research Projects \(Outstanding Young Scientist\) program for the research titled &ldquo;Development of a unified diagnostic framework for mental disorder/brain disease through user-independent and protocol-agnostic EEG representation based on interpretable topological deep learning techniques,&rdquo; \(approximately \$400,000 over three years\).
+  headline: Prof. Ko has been awarded a research grant under the New Basic Research Projects \(Outstanding Young Scientist\) program for the research titled &ldquo;Development of a unified diagnostic framework for mental disorder/brain disease through user-independent and protocol-agnostic EEG representation based on interpretable topological deep learning techniques,&rdquo; \(approximately \$400,000 over three years\).
   headline_ko: 고원준 교수님이 우수신진연구 사업의 지원 대상으로 선정되어 &ldquo;해석 가능한 위상적 딥러닝 기술 기반 사용자-독립적, 프로토콜-무관한 뇌전도 표현을 통한 정신장애/뇌질환 통합 진단 프레임워크 개발&rdquo; 연구에 대한 연구비를 지원받았습니다 \(3년간 약 5.6억원\).
 
 - date: 21, February, 2025
-  headline: Prof. Ko's work on "SLEEP-SAFE Self-supervised Learning for Estimating Electroencephalogram Patterns with Structural Analysis of Fatigue Evidence" has been accepted for publication on IEEE Access.
-  headline_ko: 고원준 교수님의 논문 "SLEEP-SAFE Self-supervised Learning for Estimating Electroencephalogram Patterns with Structural Analysis of Fatigue Evidence"이 IEEE Access에 게재 승인되었습니다.
+  headline: 'Prof. Ko''s work on "SLEEP-SAFE: Self-supervised Learning for Estimating Electroencephalogram Patterns with Structural Analysis of Fatigue Evidence" has been accepted for publication in IEEE Access.'
+  headline_ko: '고원준 교수님의 논문 "SLEEP-SAFE: Self-supervised Learning for Estimating Electroencephalogram Patterns with Structural Analysis of Fatigue Evidence"가 IEEE Access에 게재 승인되었습니다.'
 
 - date: 01, August, 2024
   headline: Prof. Ko was awarded &ldquo;Sungshin Excellent Teaching Award.&rdquo;
   headline_ko: 고원준 교수님이 &ldquo;Sungshin Excellent Teaching Award&rdquo;를 수상했습니다.
 
 - date: 05, June, 2024
-  headline: Prof. Ko's work on &ldquo;EEG-Oriented Self-Supervised Learning with Triple Information Pathways Network&rdquo; has been accepted for publication on IEEE Transactions on Cybernetics.
+  headline: Prof. Ko's work on &ldquo;EEG-Oriented Self-Supervised Learning with Triple Information Pathways Network&rdquo; has been accepted for publication in IEEE Transactions on Cybernetics.
   headline_ko: 고원준 교수님의 논문 &ldquo;EEG-Oriented Self-Supervised Learning with Triple Information Pathways Network&rdquo;이 IEEE Transactions on Cybernetics에 게재 승인되었습니다.
 
 - date: 1, September, 2023

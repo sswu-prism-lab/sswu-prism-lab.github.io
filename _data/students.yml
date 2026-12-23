@@ -2,7 +2,6 @@
   photo: Chaeyoung.jpg
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20231416@sungshin.ac.kr
   number_educ: 2
   education1: Major in Artificial Intelligence
   education1_ko: 인공지능 전공
@@ -13,7 +12,6 @@
   photo: Eunhye.jpeg
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20231162@sungshin.ac.kr
   number_educ: 2
   education1: Major in Artificial Intelligence
   education1_ko: 인공지능 전공
@@ -24,18 +22,16 @@
   photo: Yoonseo.jpeg
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20231339@sungshin.ac.kr
   number_educ: 2
   education1: Major in Artificial Intelligence
   education1_ko: 인공지능 전공
-  education2: Biosignal representation, information-theoritic model
+  education2: Biosignal representation, information-theoretic model
   education2_ko: 생체신호 표현, 정보-이론 모델
 
 - name: Chaelin Lee (이채린)
   photo: Chaelin.jpeg
   info: Undergraduate Intern
   info_ko: 학부 인턴
-  email: 20241260@sungshin.ac.kr
   number_educ: 2
   education1: Major in Artificial Intelligence
   education1_ko: 인공지능 전공
@@ -46,7 +42,6 @@
   photo: sw-dragon.JPG
   info: Contact us:)
   info_ko: 문의하세요:)
-  email: tmp@tmp.tmp
   number_educ: 0
   education1:
   education2:

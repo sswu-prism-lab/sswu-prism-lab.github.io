@@ -9,7 +9,7 @@
 
 - title: "A Novel Self-Supervised Deep Learning Framework for Pattern Recognition of Neurodegenerative Disease via Graph-based Phenotype–Genotype Relation Modeling"
   image: sac26.png
-  description: "We designe a novel graph neural network architecture and data-oriented self-supervised learning strategy for imaging genetics."
+  description: "We design a novel graph neural network architecture and data-oriented self-supervised learning strategy for imaging genetics."
   description_ko: "영상유전학(imaging genetics)을 위한 새로운 그래프 신경망(GNN) 구조와 데이터 지향 자기지도학습 전략을 설계했습니다."
   authors: C. Park* & M. Cho*, Y. Kim, W. Jung, W. Ko
   link:
@@ -22,7 +22,7 @@
 - title: "SLEEP-SAFE: Self-supervised Learning for Estimating Electroencephalogram Patterns with Structural Analysis of Fatigue Evidence"
   image: dummy.png
   description: ""
-  authors: W. Ko, J Choe, J. Kang
+  authors: W. Ko, J. Choe, J. Kang
   link:
     url: https://ieeexplore.ieee.org/document/10902181
     display: IEEE Access 13 (2025)
@@ -30,7 +30,7 @@
 
 - title: "EEG-Oriented Self-Supervised Learning with Triple Information Pathways Network"
   image: tcyb25.png
-  description: "We designe a novel deep neural network architecture, adaptive layer normalization algorithm, and data-oriented self-supervised learning strategy for EEG analysis."
+  description: "We design a novel deep neural network architecture, adaptive layer normalization algorithm, and data-oriented self-supervised learning strategy for EEG analysis."
   description_ko: "EEG 분석을 위한 새로운 심층 신경망 구조, 적응형 계층 정규화(adaptive layer normalization) 알고리즘, 그리고 데이터 지향 자기지도학습 전략을 설계했습니다."
   authors: W. Ko, S. Jeong, S.-K. Song, H.-I. Suk
   link:
@@ -68,7 +68,7 @@
   
 - title: "A Deep Generative-Discriminative Learning for Multi-modal Representation in Imaging Genetics"
   image: tmi22.png
-  description: "We designe a deep generative-discriminative learning framework for modeling phenotype-genotype relations."
+  description: "We design a deep generative-discriminative learning framework for modeling phenotype-genotype relations."
   description_ko: "표현형–유전형 관계를 모델링하기 위한 심층 생성–판별 학습(generative–discriminative learning) 프레임워크를 설계했습니다."
   authors: W. Ko, W. Jung, E. Jeon, H.-I. Suk
   link:

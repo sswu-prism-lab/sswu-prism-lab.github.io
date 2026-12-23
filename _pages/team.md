@@ -45,7 +45,7 @@ permalink: /team/
 <div class="col-sm-6 clearfix">
   <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="25%" style="float: left" />
   <h4>{{ member.name }}</h4>
-  <i><span class="i18n-en">{{ member.info }}</span><span class="i18n-ko">{{ member.info_ko }}</span> <!-- <br>email: <{{ member.email }}></i> -->
+  <i><span class="i18n-en">{{ member.info }}</span><span class="i18n-ko">{{ member.info_ko }}</span></i>
   <ul style="overflow: hidden">
 
   {% if member.number_educ == 1 %}
