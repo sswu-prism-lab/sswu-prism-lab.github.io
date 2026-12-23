@@ -19,7 +19,7 @@
   news1: <a style="color:#6c6fa9">SAC26 Acceptance rate 24%</a>
   #news2: See [Physics World](https://physicsworld.com/a/cooper-pairs-spotted-above-critical-temperature-for-superconductivity/), [SRON news](https://www.sron.nl/news/5169-elektronparen-blijven-stabiel-boven-kritische-temperatuur-supergeleiding), [TU Delft news](https://www.tudelft.nl/en/2021/eemcs/inexplicably-stable-electron-pairs-without-superconductivity), [Leiden news](https://www.universiteitleiden.nl/en/news/2021/10/new-quantum-liquid-discovered).
 
-- title: "SLEEP-SAFE: Self-supevised Learning for Estimating Electroencephalogram Patterns with Structural Analysis of Fatigue Evidence"
+- title: "SLEEP-SAFE: Self-supervised Learning for Estimating Electroencephalogram Patterns with Structural Analysis of Fatigue Evidence"
   image: dummy.png
   description: ""
   authors: W. Ko, J Choe, J. Kang

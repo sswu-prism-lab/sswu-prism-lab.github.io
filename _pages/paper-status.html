@@ -1,0 +1,85 @@
+---
+layout: gridlay
+title: "PRISM Lab - Paper Status"
+excerpt: "PRISM Lab: Paper status board."
+sitemap: false
+permalink: /paper-status/
+---
+<style>
+#pb{--p:#5b21b6;--pb:#e9d5ff;--card:#fff;--col:#fafdff;--t:#333;--m:#666;--hover:#f3e8ff;padding-bottom:40px}
+html[data-theme="dark"] #pb{--p:#b79cf0;--pb:#34304a;--card:#1d212a;--col:#171b22;--t:#e6edf3;--m:#99a1ad;--hover:#2a2440}
+#pb .back{font-size:13px;color:var(--p)}
+#pb h1,#pb h2,#pb h3{font-family:inherit}
+#pb h1{margin:10px 0 6px}
+#pb .lead2{font-size:15px;color:var(--m);margin:0 0 20px}
+#pb .f{margin:0 6px 24px 0;padding:5px 14px;border-radius:999px;border:1px solid var(--pb);background:var(--card);color:var(--p);font-size:13px}
+#pb .f:hover{background:var(--hover)}
+#pb .f.active{background:#5b21b6;border-color:#5b21b6;color:#fff}
+#pb .board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+@media(max-width:991px){#pb .board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#pb .board{grid-template-columns:1fr}}
+#pb .col{background:var(--col);border:1px solid var(--pb);border-radius:8px;overflow:hidden}
+#pb .bar{height:5px;background:var(--c)}
+#pb .hd{display:flex;justify-content:space-between;align-items:baseline;padding:14px 16px 12px}
+#pb .hd h2{margin:0;font-size:17px;font-weight:600;color:var(--p)}
+#pb .n{font-size:14px;color:var(--m)}
+#pb .cards{padding:0 12px 4px}
+#pb .card{background:var(--card);border:1px solid var(--pb);border-radius:8px;padding:14px;margin-bottom:12px}
+#pb .card h3{margin:0 0 8px;font-size:15px;line-height:1.45;font-weight:600;color:var(--t)}
+#pb .card p{margin:0 0 3px;font-size:13px;color:var(--m)}
+#pb .tag{display:inline-block;padding:1px 8px;margin-bottom:8px;border-radius:999px;font-size:11px}
+#pb .conf{background:#dbeafe;color:#1d4ed8}#pb .journal{background:#dcfce7;color:#15803d}
+#pb .card .v,#pb .v a{color:var(--p);font-weight:600}
+#pb .empty{padding:28px 0;text-align:center;font-size:13px;color:var(--m)}
+#pb .more{width:100%;margin-bottom:12px;padding:8px;border:1px solid var(--pb);border-radius:8px;background:var(--card);color:var(--p);font-size:13px;font-weight:600}
+#pb .more:hover{background:var(--hover)}
+</style>
+<div id="pb">
+<a class="back" href="{{ site.url }}{{ site.baseurl }}/publications">← <span class="i18n-en">Back to Achievements</span><span class="i18n-ko">성과로 돌아가기</span></a>
+<h1><span class="i18n-en">Paper Status</span><span class="i18n-ko">논문 현황</span></h1>
+<p class="lead2"><span class="i18n-en">Where each of our papers stands, from preparation to publication.</span><span class="i18n-ko">연구실 논문이 어느 단계에 있는지 보여줍니다.</span></p>
+<button class="f active" data-t="all"><span class="i18n-en">All</span><span class="i18n-ko">전체</span></button><button class="f" data-t="journal"><span class="i18n-en">Journal</span><span class="i18n-ko">학술지</span></button><button class="f" data-t="conf"><span class="i18n-en">Conference</span><span class="i18n-ko">학술대회</span></button>
+<div class="board">
+{% assign cols = "preparing|In Preparation|준비 중|rgb(188,90,93);submitted|Submitted|제출됨|rgb(242,221,134);review|Review & Revision|리뷰 및 리비전 중|rgb(75,85,210);done|Completed|완성됨|rgb(111,142,114)" | split: ";" %}
+{% for c in cols %}{% assign x = c | split: "|" %}
+{% if x[0] == "done" %}{% assign ps = site.data.publist %}{% else %}{% assign ps = site.data.paper_status | where: "status", x[0] %}{% endif %}
+<section class="col" style="--c:{{ x[3] }}"><div class="bar"></div>
+<div class="hd"><h2><span class="i18n-en">{{ x[1] }}</span><span class="i18n-ko">{{ x[2] }}</span></h2><span class="n"><span class="k">{{ ps.size }}</span><span class="i18n-ko">편</span></span></div>
+<div class="cards">
+{% for p in ps %}{% assign t = p.type %}{% if x[0] == "done" %}{% if p.link.display contains "Proc." %}{% assign t = "conf" %}{% else %}{% assign t = "journal" %}{% endif %}{% endif %}
+<article class="card" data-t="{{ t }}">{% if t == "conf" %}<span class="tag conf"><span class="i18n-en">Conference</span><span class="i18n-ko">학술대회</span></span>{% elsif t == "journal" %}<span class="tag journal"><span class="i18n-en">Journal</span><span class="i18n-ko">학술지</span></span>{% endif %}
+<h3>{{ p.title }}</h3><p>{{ p.authors }}</p>{% if x[0] == "done" %}<p class="v"><a href="{{ p.link.url }}">{{ p.link.display }}</a></p>{% elsif p.venue %}<p class="v">{{ p.venue }}</p>{% endif %}</article>{% endfor %}
+<p class="empty" hidden><span class="i18n-en">No papers yet</span><span class="i18n-ko">등록된 논문이 없습니다</span></p>
+<button class="more" hidden><span class="open"><span class="i18n-en">Show <span class="r"></span> more</span><span class="i18n-ko"><span class="r"></span>편 더 보기</span></span><span class="close-l" hidden><span class="i18n-en">Show less</span><span class="i18n-ko">접기</span></span></button>
+</div></section>{% endfor %}
+</div></div>
+<script>
+(function(){
+  var LIMIT=5, type='all', cols=[].slice.call(document.querySelectorAll('#pb .col'));
+  function draw(){
+    cols.forEach(function(c){
+      var n=0, open=c.dataset.open==='1', more=c.querySelector('.more');
+      // 완성됨 칸(마지막)만 최근 LIMIT편으로 접어 둡니다.
+      var fold=c===cols[cols.length-1];
+      c.querySelectorAll('.card').forEach(function(k){
+        var t=k.dataset.t, ok=type==='all'||!t||t===type;   // 종류가 없는 논문은 항상 표시
+        if(ok) n++;
+        k.style.display=ok&&(!fold||open||n<=LIMIT)?'':'none';
+      });
+      c.querySelector('.k').textContent=n;
+      c.querySelector('.empty').hidden=n>0;
+      more.hidden=!fold||n<=LIMIT;
+      more.querySelectorAll('.r').forEach(function(r){r.textContent=n-LIMIT});
+      more.querySelector('.open').hidden=open;
+      more.querySelector('.close-l').hidden=!open;
+    });
+  }
+  document.querySelectorAll('#pb .f').forEach(function(b){b.onclick=function(){
+    type=b.dataset.t;
+    document.querySelectorAll('#pb .f').forEach(function(o){o.classList.toggle('active',o===b)});
+    draw();
+  }});
+  cols.forEach(function(c){c.querySelector('.more').onclick=function(){c.dataset.open=c.dataset.open==='1'?'':'1';draw()}});
+  draw();
+})();
+</script>

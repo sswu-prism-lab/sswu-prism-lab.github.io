@@ -1,0 +1,31 @@
+# status: preparing(준비 중) | submitted(제출됨) | review(리뷰 및 리비전 중)
+# 상태가 바뀌면 status 값만 고치면 됩니다. venue(투고처)와 type(journal | conf)은 선택 항목입니다.
+# 완성됨 칸은 _data/publist.yml 에서 자동으로 채워집니다. 게재된 논문은 여기서 지우고 publist.yml 에 추가하세요.
+- title: "Spatio-Genomic Multi-Scale Representation Learning Framework for Multimodal IDH Mutation Prediction"
+  authors: "Chanmi Park, Jiho Lee, Wonjun Ko"
+  status: preparing
+- title: "Change-Decomposed Dual-Decoder Network for Longitudinal Lesion Evolution Prediction in Diffuse Glioma"
+  authors: "Minseo Cho, Jiho Lee, Wonjun Ko"
+  status: preparing
+- title: "Latent Representation of Single-Channel EEG for Label-Efficient Apnea Screening"
+  authors: "Yoonkyeong Kang, Chanmi Park, Yeonji Kim, Wonjun Ko"
+  status: preparing
+- title: "Data-oriented Self-supervised Learning Approach on Genetic Pattern Recognition for Cancer of Unknown Primary Diagnosis"
+  authors: "Yeonji Kim, Chanmi Park, Yoonkyeong Kang, Wonjun Ko"
+  status: preparing
+- title: "A Novel Topological Deep Learning Framework for ADHD Diagnosis by EEG Representation"
+  authors: "Yobin Yoon, Jeongwon Choe, Wonjun Ko"
+  status: preparing
+- title: "Dynamic Region-Gene Interaction Selection for MRI-Genomic IDH Prediction in Glioma"
+  authors: "Yunseo Kim, Jiho Lee, Wonjun Ko"
+  status: preparing
+- title: "RCRC-Net: Reconstruction-Calibrated Route Conformal Networks for Reliable Arrival-Time Bounds from Public Traffic Data"
+  authors: "Chaelin Lee, Jonggu Kang, Wonjun Ko"
+  venue: "Scientific Reports"
+  type: journal
+  status: submitted
+- title: "A Data-Centric Self-Supervised Learning for Phenotype–Genotype Relation Modeling via Deep Graph Neural Network Architecture"
+  authors: "Minseo Cho* & Chanmi Park*, Yeonji Kim, Wonsik Jung, Wonjun Ko"
+  venue: "Cognitive Computation"
+  type: journal
+  status: review
