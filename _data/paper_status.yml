@@ -8,9 +8,6 @@
 - title: "Change-Decomposed Dual-Decoder Network for Longitudinal Lesion Evolution Prediction in Diffuse Glioma"
   authors: "M. Cho, J. Lee, & W. Ko†"
   status: preparing
-- title: "Latent Representation of Single-Channel EEG for Label-Efficient Apnea Screening"
-  authors: "Y. Kang, C. Park, Y. Kim, & W. Ko†"
-  status: preparing
 - title: "Data-oriented Self-supervised Learning Approach on Genetic Pattern Recognition for Cancer of Unknown Primary Diagnosis"
   authors: "Y. Kim, C. Park, Y. Kang, & W. Ko†"
   status: preparing
@@ -28,6 +25,11 @@
 - title: "Brain-Age Pretraining in Cognitively Normal Subjects for EEG-Based Cognitive Disorder Classification"
   authors: "W. Jung, C. Lee, & W. Ko†"
   venue: "Biomedical Signal Processing and Control"
+  type: journal
+  status: submitted
+- title: "Latent Representation of Single-Channel EEG for Label-Efficient Apnea Screening"
+  authors: "Y. Kang, C. Park, Y. Kim, & W. Ko†"
+  venue: "Interdisciplinary Sciences: Computational Life Sciences"
   type: journal
   status: submitted
 - title: "A Data-Centric Self-Supervised Learning for Phenotype–Genotype Relation Modeling via Deep Graph Neural Network Architecture"
