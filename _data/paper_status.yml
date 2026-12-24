@@ -47,11 +47,6 @@
   venue: "Computer Methods and Programs in Biomedicine"
   type: journal
   status: submitted
-- title: "Spatio-Genomic Multi-Scale Network for IDH Mutation Prediction in Glioma from MRI and Genomic Data"
-  authors: "C. Park, J. Lee, & W. Ko†"
-  venue: "IEEE Transactions on Medical Imaging"
-  type: journal
-  status: submitted
 - title: "A Data-Centric Self-Supervised Learning for Phenotype–Genotype Relation Modeling via Deep Graph Neural Network Architecture"
   authors: "M. Cho*, C. Park*, Y. Kim, W. Jung, & W. Ko†"
   venue: "Cognitive Computation"
@@ -65,5 +60,10 @@
 - title: "Data-oriented Self-supervised Learning Approach to Genetic Pattern Recognition for Cancer of Unknown Primary Diagnosis"
   authors: "Y. Kim, C. Park, Y. Kang, & W. Ko†"
   venue: "IEEE Transactions on Neural Networks and Learning Systems"
+  type: journal
+  status: review
+- title: "Spatio-Genomic Multi-Scale Network for IDH Mutation Prediction in Glioma from MRI and Genomic Data"
+  authors: "C. Park, J. Lee, & W. Ko†"
+  venue: "IEEE Transactions on Medical Imaging"
   type: journal
   status: review
