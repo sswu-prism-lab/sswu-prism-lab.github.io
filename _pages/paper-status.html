@@ -59,8 +59,8 @@ html[data-theme="dark"] #pb{--p:#b79cf0;--pb:#34304a;--card:#1d212a;--col:#171b2
   function draw(){
     cols.forEach(function(c){
       var n=0, open=c.dataset.open==='1', more=c.querySelector('.more');
-      // 완성됨 칸(마지막)만 최근 LIMIT편으로 접어 둡니다.
-      var fold=c===cols[cols.length-1];
+      // 준비 중(첫 번째)과 완성됨(마지막) 칸은 LIMIT편만 보이게 접어 둡니다.
+      var fold=c===cols[0]||c===cols[cols.length-1];
       c.querySelectorAll('.card').forEach(function(k){
         var t=k.dataset.t, ok=type==='all'||!t||t===type;   // 종류가 없는 논문은 항상 표시
         if(ok) n++;
