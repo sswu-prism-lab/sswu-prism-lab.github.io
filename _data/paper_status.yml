@@ -42,11 +42,6 @@
   venue: "Interdisciplinary Sciences: Computational Life Sciences"
   type: journal
   status: submitted
-- title: "Data-oriented Self-supervised Learning Approach on Genetic Pattern Recognition for Cancer of Unknown Primary Diagnosis"
-  authors: "Y. Kim, C. Park, Y. Kang, & W. Ko†"
-  venue: "IEEE Transactions on Neural Networks and Learning Systems"
-  type: journal
-  status: submitted
 - title: "Change-Decomposed Dual-Decoder Network for Longitudinal Lesion Evolution Prediction in Diffuse Glioma"
   authors: "M. Cho, J. Lee, & W. Ko†"
   venue: "Computer Methods and Programs in Biomedicine"
@@ -65,5 +60,10 @@
 - title: "Brain-Age Pretraining in Cognitively Normal Subjects for EEG-Based Cognitive Disorder Classification"
   authors: "W. Jung*, C. Lee*, & W. Ko†"
   venue: "Biomedical Signal Processing and Control"
+  type: journal
+  status: review
+- title: "Data-oriented Self-supervised Learning Approach on Genetic Pattern Recognition for Cancer of Unknown Primary Diagnosis"
+  authors: "Y. Kim, C. Park, Y. Kang, & W. Ko†"
+  venue: "IEEE Transactions on Neural Networks and Learning Systems"
   type: journal
   status: review
