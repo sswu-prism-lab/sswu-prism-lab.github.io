@@ -2,11 +2,6 @@
 # 상태가 바뀌면 status 값만 고치면 됩니다. venue(투고처)와 type(journal | conf)은 선택 항목입니다. 준비 중 논문의 venue 는 "Targeted: ..." 로 표시됩니다.
 # 완성됨 칸은 _data/publist.yml 에서 자동으로 채워집니다. 게재된 논문은 여기서 지우고 publist.yml 에 추가하세요.
 # 저자 표기: 2명은 "A & B†", 3명 이상은 "A, B, & C†". 공동 1저자는 이름 뒤에 *, 교신저자(보통 마지막 저자, 공동이면 모두)는 †를 붙입니다. publist.yml 도 같습니다.
-- title: "Spatio-Genomic Multi-Scale Representation Learning Framework for Multimodal IDH Mutation Prediction"
-  authors: "C. Park, J. Lee, & W. Ko†"
-  venue: "IEEE Transactions on Medical Imaging"
-  type: journal
-  status: preparing
 - title: "Dynamic Region-Gene Interaction Selection for MRI-Genomic IDH Prediction in Glioma"
   authors: "Y. Kim, J. Lee, & W. Ko†"
   venue: "ACM Transactions on Computing for Healthcare"
@@ -55,6 +50,11 @@
 - title: "Change-Decomposed Dual-Decoder Network for Longitudinal Lesion Evolution Prediction in Diffuse Glioma"
   authors: "M. Cho, J. Lee, & W. Ko†"
   venue: "Computer Methods and Programs in Biomedicine"
+  type: journal
+  status: submitted
+- title: "Spatio-Genomic Multi-Scale Representation Learning Framework for Multimodal IDH Mutation Prediction"
+  authors: "C. Park, J. Lee, & W. Ko†"
+  venue: "IEEE Transactions on Medical Imaging"
   type: journal
   status: submitted
 - title: "A Data-Centric Self-Supervised Learning for Phenotype–Genotype Relation Modeling via Deep Graph Neural Network Architecture"
