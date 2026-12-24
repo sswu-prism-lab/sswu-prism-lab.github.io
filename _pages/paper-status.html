@@ -10,8 +10,7 @@ permalink: /paper-status/
 html[data-theme="dark"] #pb{--p:#b79cf0;--pb:#34304a;--card:#1d212a;--col:#171b22;--t:#e6edf3;--m:#99a1ad;--hover:#2a2440}
 #pb .back{font-size:13px;color:var(--p)}
 #pb h1,#pb h2,#pb h3{font-family:inherit}
-#pb h1{margin:10px 0 6px}
-#pb .lead2{font-size:15px;color:var(--m);margin:0 0 20px}
+#pb h1{margin:10px 0 20px}
 #pb .f{margin:0 6px 24px 0;padding:5px 14px;border-radius:999px;border:1px solid var(--pb);background:var(--card);color:var(--p);font-size:13px}
 #pb .f:hover{background:var(--hover)}
 #pb .f.active{background:#5b21b6;border-color:#5b21b6;color:#fff}
@@ -37,7 +36,6 @@ html[data-theme="dark"] #pb{--p:#b79cf0;--pb:#34304a;--card:#1d212a;--col:#171b2
 <div id="pb">
 <a class="back" href="{{ site.url }}{{ site.baseurl }}/publications">← <span class="i18n-en">Back to Achievements</span><span class="i18n-ko">성과로 돌아가기</span></a>
 <h1><span class="i18n-en">Paper Status</span><span class="i18n-ko">논문 현황</span></h1>
-<p class="lead2"><span class="i18n-en">Where each of our papers stands, from preparation to publication.</span><span class="i18n-ko">연구실 논문이 어느 단계에 있는지 보여줍니다.</span></p>
 <button class="f active" data-t="all"><span class="i18n-en">All</span><span class="i18n-ko">전체</span></button><button class="f" data-t="journal"><span class="i18n-en">Journal</span><span class="i18n-ko">학술지</span></button><button class="f" data-t="conf"><span class="i18n-en">Conference</span><span class="i18n-ko">학술대회</span></button>
 <div class="board">
 {% assign cols = "preparing|In Preparation|준비 중|rgb(188,90,93);submitted|Submitted|제출됨|rgb(242,221,134);review|Review & Revision|리뷰 및 리비전 중|rgb(75,85,210);done|Completed|완성됨|rgb(111,142,114)" | split: ";" %}
