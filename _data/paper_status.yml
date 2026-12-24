@@ -42,11 +42,6 @@
   venue: "Scientific Reports"
   type: journal
   status: submitted
-- title: "Brain-Age Pretraining in Cognitively Normal Subjects for EEG-Based Cognitive Disorder Classification"
-  authors: "W. Jung*, C. Lee*, & W. Ko†"
-  venue: "Biomedical Signal Processing and Control"
-  type: journal
-  status: submitted
 - title: "Latent Representation of Single-Channel EEG for Label-Efficient Apnea Screening"
   authors: "Y. Kang, C. Park, Y. Kim, & W. Ko†"
   venue: "Interdisciplinary Sciences: Computational Life Sciences"
@@ -65,5 +60,10 @@
 - title: "A Data-Centric Self-Supervised Learning for Phenotype–Genotype Relation Modeling via Deep Graph Neural Network Architecture"
   authors: "M. Cho*, C. Park*, Y. Kim, W. Jung, & W. Ko†"
   venue: "Cognitive Computation"
+  type: journal
+  status: review
+- title: "Brain-Age Pretraining in Cognitively Normal Subjects for EEG-Based Cognitive Disorder Classification"
+  authors: "W. Jung*, C. Lee*, & W. Ko†"
+  venue: "Biomedical Signal Processing and Control"
   type: journal
   status: review
