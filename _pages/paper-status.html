@@ -48,7 +48,7 @@ html[data-theme="dark"] #pb{--p:#b79cf0;--pb:#34304a;--card:#1d212a;--col:#171b2
 <div class="cards">
 {% for p in ps %}{% assign t = p.type %}{% if x[0] == "done" %}{% if p.link.display contains "Proc." %}{% assign t = "conf" %}{% else %}{% assign t = "journal" %}{% endif %}{% endif %}
 <article class="card" data-t="{{ t }}">{% if t == "conf" %}<span class="tag conf"><span class="i18n-en">Conference</span><span class="i18n-ko">학술대회</span></span>{% elsif t == "journal" %}<span class="tag journal"><span class="i18n-en">Journal</span><span class="i18n-ko">학술지</span></span>{% endif %}
-<h3>{{ p.title }}</h3><p>{{ p.authors }}</p>{% if x[0] == "done" %}<p class="v"><a href="{{ p.link.url }}">{{ p.link.display }}</a></p>{% elsif p.venue %}<p class="v">{{ p.venue }}</p>{% endif %}</article>{% endfor %}
+<h3>{{ p.title }}</h3><p>{{ p.authors }}</p>{% if x[0] == "done" %}<p class="v"><a href="{{ p.link.url }}">{{ p.link.display }}</a></p>{% elsif p.venue and x[0] == "preparing" %}<p class="v"><em>Targeted: {{ p.venue }}</em></p>{% elsif p.venue %}<p class="v">{{ p.venue }}</p>{% endif %}</article>{% endfor %}
 <p class="empty" hidden><span class="i18n-en">No papers yet</span><span class="i18n-ko">등록된 논문이 없습니다</span></p>
 <button class="more" hidden><span class="open"><span class="i18n-en">Show <span class="r"></span> more</span><span class="i18n-ko"><span class="r"></span>편 더 보기</span></span><span class="close-l" hidden><span class="i18n-en">Show less</span><span class="i18n-ko">접기</span></span></button>
 </div></section>{% endfor %}
