@@ -3,6 +3,9 @@
   <p class="deadlines-updated">
     <span class="i18n-en">Last data update:</span><span class="i18n-ko">마지막 데이터 업데이트:</span> {{ site.data.deadlines.updated }} <span class="i18n-en">(Updated automatically every day · based on </span><span class="i18n-ko">(매일 자동 갱신 · </span><a href="https://github.com/ccfddl/ccf-deadlines" target="_blank" rel="noopener">ccf-deadlines</a><span class="i18n-en"> data)</span><span class="i18n-ko"> 데이터 기반)</span>
   </p>
+  <p class="deadlines-info-note">
+    <span class="i18n-en">Acceptance rates are for the most recent edition with published figures (select a rate for its source). BK21+ IF follows the </span><span class="i18n-ko">채택률은 수치가 확인된 가장 최근 학회 기준이며, 누르면 출처로 이동합니다. BK21+ IF는 </span><a href="https://gist.github.com/Pusnow/6eb933355b5cb8d31ef1abcb3c3e1206" target="_blank" rel="noopener"><span class="i18n-en">2018 BK21 Plus list</span><span class="i18n-ko">2018년 BK21플러스 목록</span></a><span class="i18n-en">; “–” means no value is available.</span><span class="i18n-ko"> 기준이고, “–”는 확인된 값이 없다는 뜻입니다.</span>
+  </p>
 
   <div class="deadlines-filters">
     <button class="deadlines-filter-btn active" data-tag="all"><span class="i18n-en">All</span><span class="i18n-ko">전체</span></button>
@@ -61,6 +64,27 @@
           <p class="deadlines-fullname">{{ conf.full_name }}</p>
           <p class="deadlines-meta">📅 {{ conf.date }}</p>
           <p class="deadlines-meta">📍 {{ conf.place }}</p>
+
+          {% assign info = site.data.conference_info[conf.name] %}
+          <dl class="deadlines-info">
+            <div class="deadlines-info-item">
+              <dt><span class="i18n-en">Acceptance</span><span class="i18n-ko">채택률</span>{% if info.rate %} ({{ info.year }}){% endif %}</dt>
+              <dd>
+                {% if info.rate %}
+                <a href="{{ info.source }}" target="_blank" rel="noopener" title="{{ info.accepted }} / {{ info.submitted }}">{{ info.rate }}%</a>
+                {% if info.scope_en %}<span class="deadlines-info-sub"><span class="i18n-en">{{ info.scope_en }}</span><span class="i18n-ko">{{ info.scope_ko }}</span></span>{% endif %}
+                {% else %}–{% endif %}
+              </dd>
+            </div>
+            <div class="deadlines-info-item">
+              <dt>BK21+ IF</dt>
+              <dd>
+                {% if info.bk21.size > 0 %}
+                {% for b in info.bk21 %}<span class="deadlines-info-value">{{ b.value }}{% if b.type %} <span class="deadlines-info-type">{{ b.type }}</span>{% endif %}</span>{% endfor %}
+                {% else %}–{% endif %}
+              </dd>
+            </div>
+          </dl>
 
           <div class="deadlines-countdown">
             <div class="deadlines-countdown-unit">
@@ -258,6 +282,42 @@
   margin: 2px 0;
 }
 
+/* ---- 채택률 / BK21+ IF (_data/conference_info.yml) ---- */
+.deadlines-info-note {
+  font-size: 15px;
+  color: #7c7c7c;
+  margin: -8px 0 16px;
+}
+.deadlines-info-note a { color: var(--prism-purple); }
+.deadlines-info {
+  display: flex;
+  gap: 12px;
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px dashed var(--prism-purple-border);
+}
+.deadlines-info-item { flex: 1; min-width: 0; }
+.deadlines-info dt {
+  font-size: 14px;
+  font-weight: 400;
+  color: #767676;
+}
+.deadlines-info dd {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--prism-purple);
+}
+.deadlines-info dd a { color: inherit; }
+.deadlines-info-value { margin-right: 10px; white-space: nowrap; }
+.deadlines-info-type,
+.deadlines-info-sub {
+  font-size: 13px;
+  font-weight: 400;
+  color: #767676;
+}
+.deadlines-info-sub { display: block; line-height: 1.35; }
+
 .deadlines-countdown {
   display: flex;
   justify-content: space-between;
@@ -342,6 +402,10 @@ html[data-theme="dark"] .deadlines-card {
 }
 html[data-theme="dark"] .deadlines-fullname { color: #a9b1bd; }
 html[data-theme="dark"] .deadlines-meta { color: #99a1ad; }
+html[data-theme="dark"] .deadlines-info-note,
+html[data-theme="dark"] .deadlines-info dt,
+html[data-theme="dark"] .deadlines-info-type,
+html[data-theme="dark"] .deadlines-info-sub { color: #99a1ad; }
 html[data-theme="dark"] .deadlines-label { color: #808894; }
 html[data-theme="dark"] .deadlines-local-time { color: #8b939f; }
 html[data-theme="dark"] .deadlines-card.deadlines-past .deadlines-num { color: #808894; }
