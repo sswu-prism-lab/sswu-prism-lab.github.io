@@ -1,0 +1,253 @@
+# 학회 카드에 표시되는 채택률과 BK21+ IF (수동 관리)
+# scripts/update_deadlines.py 는 이 파일을 건드리지 않으므로 매일 자동 갱신 뒤에도 값이 유지됩니다.
+#
+# 키는 _data/deadlines.yml 의 name 과 정확히 같아야 합니다.
+#   rate      : 채택률(%)           year   : 그 채택률의 학회 연도
+#   accepted / submitted : 채택 / 투고 편수 (카드에 마우스를 올리면 표시)
+#   scope_en / scope_ko  : 집계 범위가 일반적인 본 학회 논문과 다를 때만 적음
+#   source    : 채택률 출처
+#   bk21      : BK21플러스 IF (2018). 발표 유형별로 다르면 type 을 함께 적음
+# 확인되지 않은 값은 적지 않습니다. 카드에는 "–" 로 표시됩니다.
+# BK21+ IF 출처: https://gist.github.com/Pusnow/6eb933355b5cb8d31ef1abcb3c3e1206
+
+AAAI:
+  year: 2026
+  rate: '17.6'
+  accepted: 4167
+  submitted: 23680
+  source: https://csconfstats.xoveexu.com/conferences/aaai/
+  bk21:
+  - value: 4
+ACCV:
+  year: 2024
+  rate: '32.1'
+  accepted: 269
+  submitted: 839
+  source: https://link.springer.com/content/pdf/bfm:978-981-96-0908-6/1
+  bk21:
+  - value: 1
+ACML:
+  year: 2025
+  rate: '29.0'
+  accepted: 79
+  submitted: 272
+  source: https://www.acml-conf.org/
+AISTATS:
+  year: 2026
+  rate: '28.1'
+  accepted: 590
+  submitted: 2102
+  source: https://csconfstats.xoveexu.com/conferences/aistats/
+  bk21:
+  - value: 1
+BMVC:
+  year: 2026
+  rate: '27.9'
+  accepted: 404
+  submitted: 1448
+  source: https://www.bmva.org/bmvc/statistics/
+CIKM:
+  year: 2026
+  rate: '26.9'
+  accepted: 597
+  submitted: 2216
+  source: https://csconfstats.xoveexu.com/conferences/cikm/2026/
+  bk21:
+  - value: 3
+COLT:
+  year: 2026
+  rate: '29.1'
+  accepted: 191
+  submitted: 657
+  source: https://raw.githubusercontent.com/mlresearch/v336/main/assets/hanneke26a/hanneke26a.pdf
+  bk21:
+  - value: 3
+CVPR:
+  year: 2026
+  rate: '25.4'
+  accepted: 4089
+  submitted: 16092
+  source: https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf
+  bk21:
+  - value: 4
+    type: Oral
+  - value: 2
+    type: Spotlight
+CogSci:
+  year: 2026
+  rate: '59.3'
+  accepted: 1166
+  submitted: 1967
+  scope_en: 'all submissions, including abstracts'
+  scope_ko: '초록 포함 전체 투고 기준'
+  source: https://x.com/cogsci_soc/status/2045120049652904065
+  bk21:
+  - value: 2
+ECCV:
+  year: 2026
+  rate: '27.1'
+  accepted: 2834
+  submitted: 10473
+  source: https://link.springer.com/content/pdf/bfm:978-3-032-36984-0/1
+  bk21:
+  - value: 2
+    type: Oral
+  - value: 1
+    type: Spotlight
+ECIR:
+  year: 2026
+  rate: '23.0'
+  accepted: 46
+  submitted: 200
+  scope_en: 'full papers'
+  scope_ko: 'Full paper 기준'
+  source: https://www.sigir.org/wp-content/uploads/2026/07/p08.pdf
+EMBC:
+  bk21: []
+ICASSP:
+  year: 2025
+  rate: '45.3'
+  accepted: 3145
+  submitted: 6947
+  source: https://openaccept.org/c/gm/icassp/
+ICCV:
+  year: 2025
+  rate: '24.0'
+  accepted: 2701
+  submitted: 11239
+  source: https://media.eventhosts.cc/Conferences/ICCV2025/iccv25_main_program.pdf
+  bk21:
+  - value: 4
+    type: Oral
+  - value: 2
+    type: Spotlight
+ICDE:
+  year: 2026
+  rate: '22.2'
+  accepted: 261
+  submitted: 1175
+  source: https://csconfstats.xoveexu.com/conferences/icde/
+  bk21:
+  - value: 3
+ICDM:
+  year: 2025
+  rate: '13.5'
+  accepted: 106
+  submitted: 785
+  scope_en: 'regular papers only; 22.4% including short papers'
+  scope_ko: 'Regular paper 기준, Short paper 포함 시 22.4%'
+  source: https://icdm.zhonghuapu.com/ICDMAcceptanceRates.shtml
+  bk21:
+  - value: 3
+ICLR:
+  year: 2026
+  rate: '27.4'
+  accepted: 5355
+  submitted: 19525
+  source: https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/
+ICML:
+  year: 2026
+  rate: '26.6'
+  accepted: 6552
+  submitted: 24661
+  source: https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf
+  bk21:
+  - value: 4
+    type: Oral
+ICPR:
+  year: 2026
+  rate: '49.6'
+  accepted: 710
+  submitted: 1432
+  source: https://icpr2026.org/files/icpr2026-booklet.pdf
+  bk21:
+  - value: 1
+IJCAI:
+  year: 2026
+  rate: '13.6'
+  accepted: 713
+  submitted: 5233
+  scope_en: 'main track'
+  scope_ko: '메인 트랙 기준'
+  source: https://csconfstats.xoveexu.com/conferences/ijcai/
+  bk21:
+  - value: 4
+ISBI:
+  year: 2026
+  rate: '51.0'
+  accepted: 893
+  submitted: 1750
+  scope_en: 'all submissions, including abstracts'
+  scope_ko: '초록 포함 전체 투고 기준'
+  source: https://confcats-event-sessions.s3.us-east-1.amazonaws.com/isbi26/uploads/ISBI_2026_Program_v13.pdf
+MICCAI:
+  year: 2026
+  rate: '26.5'
+  accepted: 1167
+  submitted: 4402
+  source: https://link.springer.com/content/pdf/bfm:978-3-032-38059-3%2F1
+  bk21:
+  - value: 1
+MVA:
+  year: 2025
+  rate: '53.8'
+  accepted: 64
+  submitted: 119
+  scope_en: 'oral and poster'
+  scope_ko: 'Oral, Poster 합산 기준'
+  source: https://mva-org.jp/mva2025/
+NeurIPS:
+  year: 2026
+  rate: '25.7'
+  accepted: 7900
+  submitted: 30709
+  scope_en: 'main track'
+  scope_ko: '메인 트랙 기준'
+  source: https://group.ntt/en/topics/2026/12/03/neurips2026.html
+  bk21:
+  - value: 4
+    type: Oral
+  - value: 2
+    type: Spotlight
+SIGKDD:
+  year: 2026
+  rate: '18.5'
+  accepted: 602
+  submitted: 3252
+  scope_en: 'research track'
+  scope_ko: 'Research 트랙 기준'
+  source: https://csconfstats.xoveexu.com/conferences/kdd/2026/
+  bk21:
+  - value: 4
+UAI:
+  year: 2026
+  rate: '30.5'
+  accepted: 332
+  submitted: 1087
+  source: https://csconfstats.xoveexu.com/conferences/uai/
+  bk21:
+  - value: 3
+WACV:
+  year: 2026
+  rate: '32.6'
+  accepted: 832
+  submitted: 2550
+  source: https://media.eventhosts.cc/Conferences/WACV2026/wacv_2026_program_v18_Digital.pdf
+WSDM:
+  year: 2026
+  rate: '16.3'
+  accepted: 100
+  submitted: 613
+  source: https://csconfstats.xoveexu.com/conferences/wsdm/2026/
+  bk21:
+  - value: 3
+WWW:
+  year: 2026
+  rate: '20.1'
+  accepted: 676
+  submitted: 3370
+  scope_en: 'research track'
+  scope_ko: 'Research 트랙 기준'
+  source: https://publications.hse.ru/pubs/share/direct/1152301113.pdf
+  bk21:
+  - value: 4
