@@ -1,0 +1,25 @@
+---
+layout: null
+sitemap: false
+permalink: /others/
+---
+{% assign base = site.url | append: site.baseurl %}<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>PRISM Lab - Others</title>
+  <!-- Others is now a menu of separate pages; keep old links (and their #anchors) working. -->
+  <script>
+    var hash = location.hash;
+    location.replace('{{ base }}' + (hash === '#playground' ? '/playground/' :
+      !hash || hash === '#deadlines' ? '/deadlines/' : '/services/' + hash));
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ base }}/deadlines/"></noscript>
+  <link rel="canonical" href="{{ base }}/deadlines/">
+</head>
+<body>
+  <a href="{{ base }}/deadlines/">Conference Deadlines</a>
+  <a href="{{ base }}/playground/">Playground</a>
+  <a href="{{ base }}/services/">Professional Services</a>
+</body>
+</html>
