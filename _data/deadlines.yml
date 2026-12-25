@@ -1,9 +1,9 @@
 # _data/deadlines.yml
 # 이 파일은 scripts/update_deadlines.py 에 의해 자동으로 생성됩니다.
-# 마지막 자동 갱신: 2026-12-24 22:41 UTC
+# 마지막 자동 갱신: 2026-12-25 22:41 UTC
 # 수동으로 편집한 내용은 다음 자동 실행 때 덮어써질 수 있습니다.
 
-updated: '2026-12-25'
+updated: '2026-12-26'
 conferences:
 - name: CogSci
   full_name: Annual Meeting of the Cognitive Science Society
@@ -74,16 +74,6 @@ conferences:
   conf_end_utc: '2026-12-04T23:59:59Z'
   tag:
   - ML
-- name: SIGKDD
-  full_name: ACM Knowledge Discovery and Data Mining
-  link: https://kdd2027.kdd.org/
-  date: August 1-5, 2027
-  place: San Jose, California, USA
-  deadline_utc: '2026-07-27T11:59:59Z'
-  conf_end_utc: '2027-08-05T23:59:59Z'
-  tag:
-  - ML
-  - DB
 - name: AAAI
   full_name: AAAI Conference on Artificial Intelligence
   link: https://aaai.org/conference/aaai/aaai-27/
@@ -219,6 +209,16 @@ conferences:
   conf_end_utc: '2027-08-04T23:59:59Z'
   tag:
   - ML
+- name: SIGKDD
+  full_name: ACM Knowledge Discovery and Data Mining
+  link: https://kdd2027.kdd.org/
+  date: August 1-5, 2027
+  place: San Jose, California, USA
+  deadline_utc: '2027-01-26T11:59:59Z'
+  conf_end_utc: '2027-08-05T23:59:59Z'
+  tag:
+  - ML
+  - DB
 - name: COLT
   full_name: Annual Conference on Learning Theory
   link: https://learningtheory.org/colt2027/
