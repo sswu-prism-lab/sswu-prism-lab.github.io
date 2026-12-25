@@ -161,6 +161,13 @@ firstp {
   color: #A87700;
 }
 
+.schedule-link {
+  color: #0D9488; /* 청록색 계열 - 흰 배경/어두운 배경 모두 판독 가능 */
+}
+.schedule-link:hover {
+  color: #0F766E;
+}
+
 .dblp-link {
   color: #8B5CF6; /* 보라색 계열 - 흰 배경/어두운 배경 모두 판독 가능 */
 }
@@ -266,6 +273,9 @@ html[data-theme="dark"] .email-link:focus { color: #C22E26; }
 html[data-theme="dark"] .tel-link { color: #C99000; }
 html[data-theme="dark"] .tel-link:hover,
 html[data-theme="dark"] .tel-link:focus { color: #A87700; }
+html[data-theme="dark"] .schedule-link { color: #0D9488; }
+html[data-theme="dark"] .schedule-link:hover,
+html[data-theme="dark"] .schedule-link:focus { color: #0F766E; }
 html[data-theme="dark"] .dblp-link { color: #8B5CF6; }
 html[data-theme="dark"] .dblp-link:hover,
 html[data-theme="dark"] .dblp-link:focus { color: #7C3AED; }

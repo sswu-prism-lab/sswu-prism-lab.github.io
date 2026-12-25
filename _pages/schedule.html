@@ -1,0 +1,50 @@
+---
+layout: gridlay
+title: "PRISM Lab - Schedule"
+excerpt: "PRISM Lab: Wonjun Ko's schedule."
+sitemap: false
+permalink: /schedule/
+---
+{% assign cals = site.data.schedule.calendars %}
+<style>
+#sc{--p:#5b21b6;--pb:#e9d5ff;--card:#fff;--t:#333;--m:#666;--hover:#f3e8ff;padding-bottom:40px}
+html[data-theme="dark"] #sc{--p:#b79cf0;--pb:#34304a;--card:#1d212a;--t:#e6edf3;--m:#99a1ad;--hover:#2a2440}
+#sc .back{font-size:13px;color:var(--p)}
+#sc h1{font-family:inherit;margin:10px 0 16px}
+#sc .top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:16px}
+#sc .key{font-size:14px;color:var(--t)}
+#sc .key i{display:inline-block;width:12px;height:12px;margin-right:6px;border-radius:3px;vertical-align:-1px}
+#sc .edit{margin-left:auto;padding:7px 16px;border:1px solid var(--pb);border-radius:8px;background:var(--card);color:var(--p);font-size:14px;font-weight:600;text-decoration:none}
+#sc .edit:hover{background:var(--hover)}
+#sc .cal{border:1px solid var(--pb);border-radius:8px;overflow:hidden;background:#fff}
+#sc iframe{display:block;width:100%;height:720px;border:0}
+#sc .empty{margin:0;padding:80px 16px;text-align:center;background:var(--card);color:var(--m)}
+@media(max-width:767px){#sc iframe{height:560px}#sc .edit{margin-left:0}}
+</style>
+<div id="sc">
+<a class="back" href="{{ site.url }}{{ site.baseurl }}/team">← <span class="i18n-en">Back to Team</span><span class="i18n-ko">구성원으로 돌아가기</span></a>
+<h1><span class="i18n-en">Wonjun Ko's Schedule</span><span class="i18n-ko">고원준 일정표</span></h1>
+<div class="top">
+{% for c in cals %}<span class="key"><i style="background:{{ c.color }}"></i><span class="i18n-en">{{ c.name }}</span><span class="i18n-ko">{{ c.name_ko }}</span></span>{% endfor %}
+<a class="edit" href="https://calendar.google.com/calendar/r" target="_blank" rel="noopener"><span class="i18n-en">Edit in Google Calendar (owner)</span><span class="i18n-ko">일정 추가 · 수정 (본인용)</span></a>
+</div>
+<div class="cal">
+{% if cals.size > 0 %}<iframe id="sc-frame" title="Google Calendar" data-src="https://calendar.google.com/calendar/embed?ctz=Asia%2FSeoul&amp;wkst=1&amp;showTitle=0&amp;showPrint=0&amp;showCalendars=0{% for c in cals %}&amp;src={{ c.id | url_encode }}&amp;color={{ c.color | url_encode }}{% endfor %}"></iframe>
+{% else %}<p class="empty"><span class="i18n-en">The calendar is being set up.</span><span class="i18n-ko">캘린더를 준비하고 있습니다.</span></p>{% endif %}
+</div>
+</div>
+{% if cals.size > 0 %}
+<script>
+(function(){
+  var f=document.getElementById('sc-frame'), root=document.documentElement;
+  // 좁은 화면에서는 월간 대신 목록으로 보여 줍니다.
+  var mode=window.innerWidth<768?'AGENDA':'MONTH';
+  function load(){
+    var u=f.dataset.src+'&mode='+mode+'&hl='+(root.getAttribute('data-lang')==='ko'?'ko':'en');
+    if(f.src!==u) f.src=u;
+  }
+  load();
+  new MutationObserver(load).observe(root,{attributes:true,attributeFilter:['data-lang']});
+})();
+</script>
+{% endif %}

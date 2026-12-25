@@ -1,0 +1,15 @@
+# 일정표 페이지(/schedule/)에 표시할 Google 캘린더 목록
+# id: Google 캘린더 > 설정 > 캘린더 통합 > "캘린더 ID"
+# color: Google 캘린더 임베드 색상(# 포함)
+# 방문자에게 보이는 범위(제목까지 / 바쁨만)는 Google 캘린더의 공개 설정에서 정합니다.
+# 일정은 이 저장소가 아니라 Google 캘린더에서 추가하고 수정합니다.
+# 업무 캘린더는 "모든 일정 세부정보 보기", 개인 캘린더는 "한가함/바쁨 정보만 보기"로 공개합니다.
+calendars:
+  - id: 88ecab4591b813fb879cfad81bc4d8ef60fe3355de2a5e332ed7cddccd8cd299@group.calendar.google.com
+    name: Work (meetings, trips)
+    name_ko: 업무 (회의·출장)
+    color: "#3F51B5"
+  - id: 426840a8cb1b8faa70bdee35086213ad0e7fa451e119790aab15e1b11281d97e@group.calendar.google.com
+    name: Personal (busy only)
+    name_ko: 개인 (바쁨만 표시)
+    color: "#8E24AA"
