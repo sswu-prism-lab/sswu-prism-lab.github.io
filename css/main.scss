@@ -155,6 +155,70 @@ html[data-theme="dark"] .alumni-toggle > summary h2 { margin: 0; color: var(--at
 }
 .alumni-toggle[open] .alumni-arrow { transform: rotate(180deg); }
 
+/* Keep the menu on one row on tablets and small laptops */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .navbar-nav > li > a { padding-left: 7px; padding-right: 7px; }
+}
+
+/* Research: home cards and /research page (area colors come from _data/research.yml) */
+.ra-cards, .ra-area {
+  --ra-text: #555;
+  --ra-surface: #fff;
+  --ra-border: #e2e2e2;
+}
+html[data-theme="dark"] .ra-cards,
+html[data-theme="dark"] .ra-area {
+  --ra-text: var(--text);
+  --ra-surface: var(--surface);
+  --ra-border: var(--border);
+}
+.ra-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 16px 0 32px;
+}
+.ra-card, .ra-topic {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--ra-border);
+  border-radius: 10px;
+  background: var(--ra-surface);
+}
+a.ra-card { border-bottom: 4px solid var(--ra); transition: box-shadow 0.2s ease; }
+a.ra-card, a.ra-card:hover, a.ra-card:focus { color: var(--ra-text); text-decoration: none; }
+a.ra-card:hover { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14); }
+a.ra-card:focus-visible { outline: 3px solid var(--ra); outline-offset: 2px; }
+#homeid .ra-card img, .ra-topic img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+.ra-body { padding: 14px 18px 16px; text-align: left; }
+.ra-body h3 { margin: 0 0 6px; font-size: 18px; line-height: 1.3; }
+.ra-body p { margin: 0; color: var(--ra-text); }
+.ra-lead { font-size: 17px; }
+.ra-area { margin: 44px 0 56px; scroll-margin-top: 80px; }
+.ra-area > h2 { padding-left: 14px; border-left: 6px solid var(--ra); }
+.ra-desc { max-width: 900px; margin: 14px 0 20px; }
+.ra-topics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.ra-papers-title { margin: 26px 0 10px; font-size: 18px; }
+.ra-papers { padding-left: 20px; }
+.ra-papers li { margin-bottom: 6px; }
+.ra-venue { margin-left: 8px; color: var(--ra-text); font-size: 0.9em; }
+@media (max-width: 767px) {
+  .ra-topics { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .ra-cards { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* Grid overrides */
 .col-sm-1, .col-sm-2, .col-sm-3, .col-sm-5, .col-sm-6,
 .col-sm-7, .col-sm-8, .col-sm-9, .col-sm-10, .col-sm-11, .col-sm-12 {

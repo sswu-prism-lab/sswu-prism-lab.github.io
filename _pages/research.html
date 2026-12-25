@@ -1,0 +1,42 @@
+---
+title: "PRISM Lab - Research"
+layout: research
+excerpt: "PRISM Lab: research interests in machine learning, biosignals, neuroimaging and genomics, and trustworthy healthcare AI."
+sitemap: false
+permalink: /research/
+---
+{% assign base = site.url | append: site.baseurl %}
+<h1><span class="i18n-en">Research</span><span class="i18n-ko">연구</span></h1>
+<p class="ra-lead"><span class="i18n-en">We study representation learning for biomedical data, from its mathematical foundations to its use in healthcare.</span><span class="i18n-ko">수학적 토대부터 헬스케어 활용까지, 생체의학 데이터의 표현 학습을 연구합니다.</span></p>
+
+{% for area in site.data.research %}
+<section class="ra-area" id="{{ area.id }}" style="--ra: {{ area.color }}">
+  <h2><span class="i18n-en">{{ area.title }}</span><span class="i18n-ko">{{ area.title_ko }}</span></h2>
+  <p class="ra-desc"><span class="i18n-en">{{ area.desc }}</span><span class="i18n-ko">{{ area.desc_ko }}</span></p>
+  <div class="ra-topics">
+    {% for t in area.topics %}
+    <div class="ra-topic">
+      <img src="{{ base }}/images/research/panel_{{ area.id }}_{{ forloop.index }}.webp" width="1000" height="848" alt="{{ t.title }}: {{ t.text }}"{% unless forloop.parentloop.first %} loading="lazy"{% endunless %}>
+      <div class="ra-body">
+        <h3><span class="i18n-en">{{ t.title }}</span><span class="i18n-ko">{{ t.title_ko }}</span></h3>
+        <p><span class="i18n-en">{{ t.text }}</span><span class="i18n-ko">{{ t.text_ko }}</span></p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  <h3 class="ra-papers-title"><span class="i18n-en">Selected papers</span><span class="i18n-ko">관련 논문</span></h3>
+  <ul class="ra-papers">
+    {% for key in area.papers %}
+    {% assign p = site.data.publist | where_exp: "x", "x.title contains key" | first %}
+    {% if p %}
+    <li><a href="{{ p.link.url }}">{{ p.title }}</a><span class="ra-venue">{{ p.link.display }}</span></li>
+    {% else %}
+    {% assign p = site.data.paper_status | where_exp: "x", "x.title contains key" | first %}
+    {% if p %}
+    <li>{{ p.title }}<span class="ra-venue"><a href="{{ base }}/paper-status"><span class="i18n-en">In progress</span><span class="i18n-ko">진행 중</span></a></span></li>
+    {% endif %}
+    {% endif %}
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
