@@ -15,6 +15,8 @@ permalink: /others/
 {% include deadlines.html %}
 {:/nomarkdown}
 
+<hr class="others-rule">
+
 ## <span class="i18n-en">Project</span><span class="i18n-ko">프로젝트</span>
 
 <div style="text-align: justify;">
@@ -54,6 +56,8 @@ permalink: /others/
 - Scientific Reports, Biomedical Signal Processing and Control, Artificial Intelligence in Medicine etc.
 - MICCAI, ICASSP, ACPR, etc.
 </div>
+
+<hr class="others-rule">
 
 ## <span class="i18n-en">Playground</span><span class="i18n-ko">놀이터</span>
 {: #playground style="scroll-margin-top: 70px"}
