@@ -22,7 +22,7 @@
   venue: "Proc. 36th International Joint Conference on Artificial Intelligence (IJCAI2027)"
   type: conf
   status: preparing
-- title: "Safe Path Pruning with Imperfect Process Rewards: Guarantees for Small Neural Networks on Long Signals"
+- title: "What Better Process Rewards Cannot Fix: Common Failures in Path Pruning with Small Neural Networks"
   authors: "W. Ko†"
   venue: "Proc. 44th International Conference on Machine Learning (ICML2027)"
   type: conf
