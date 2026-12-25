@@ -71,7 +71,13 @@ permalink: /others/
   function resize() {
     try {
       var d = f.contentWindow.document;
-      var h = Math.max(d.body.scrollHeight, d.documentElement.scrollHeight);
+      // Measure the content itself: scrollHeight never drops below the current
+      // iframe height, so it would leave a blank gap after "Show less".
+      var r = d.createRange();
+      r.selectNodeContents(d.body);
+      var cs = f.contentWindow.getComputedStyle(d.body);
+      var h = Math.ceil(r.getBoundingClientRect().bottom + f.contentWindow.pageYOffset +
+        parseFloat(cs.paddingBottom) + parseFloat(cs.marginBottom)) + 4;
       if (h > 60) f.style.height = h + 'px';
     } catch (e) {}
   }
@@ -84,7 +90,7 @@ permalink: /others/
     try {
       if (ro) ro.disconnect();
       ro = new ResizeObserver(resize);
-      ro.observe(f.contentWindow.document.body);
+      [].forEach.call(f.contentWindow.document.body.children, function (el) { ro.observe(el); });
     } catch (e) {}
   }
 

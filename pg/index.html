@@ -116,7 +116,7 @@
   .section-sub{color:var(--muted);font-size:13px;margin:0 0 18px;max-width:74ch}
 
   /* ---------- collapse / see-more ---------- */
-  .deck.collapsed > .card-demo:nth-child(n+7){ display:none }
+  .deck.collapsed > .card-demo:nth-child(n+4){ display:none }
   .more-row{display:flex;justify-content:center;margin:20px 0 2px}
   .more-btn{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--cool);background:transparent;
     border:1px solid var(--line);padding:9px 22px;border-radius:22px;cursor:pointer;transition:.14s;letter-spacing:.04em}
@@ -543,7 +543,7 @@
 
   </div>
 
-  <div class="more-row"><button class="more-btn" id="morePhysics" type="button" aria-expanded="false"><span class="i18n-en">See more · 13 more</span><span class="i18n-ko">더보기 · 13개</span><span class="chev">▾</span></button></div>
+  <div class="more-row"><button class="more-btn" id="morePhysics" type="button" aria-expanded="false"><span class="i18n-en">See more · 16 more</span><span class="i18n-ko">더보기 · 16개</span><span class="chev">▾</span></button></div>
 
   <h2 class="section-h"><span class="i18n-en">Concepts of Machine · Deep Learning</span><span class="i18n-ko">머신러닝 · 딥러닝 개념</span> <span class="n"><span class="i18n-en">18 live · 3 soon</span><span class="i18n-ko">18개 공개 · 3개 준비 중</span></span></h2>
   <p class="section-sub"><span class="i18n-en">Core machine-learning and deep-learning ideas, hands-on — estimation, clustering, kernels, representations, and uncertainty.</span><span class="i18n-ko">머신러닝과 딥러닝의 핵심 아이디어를 직접 다뤄봅니다 — 추정, 군집화, 커널, 표현, 불확실성.</span></p>
@@ -922,13 +922,13 @@
 
   </div>
 
-  <div class="more-row"><button class="more-btn" id="moreML" type="button" aria-expanded="false"><span class="i18n-en">See more · 15 more</span><span class="i18n-ko">더보기 · 15개</span><span class="chev">▾</span></button></div>
+  <div class="more-row"><button class="more-btn" id="moreML" type="button" aria-expanded="false"><span class="i18n-en">See more · 18 more</span><span class="i18n-ko">더보기 · 18개</span><span class="chev">▾</span></button></div>
 
 </div>
 
 <script>
 (function(){
-  var SHOWN = 6;
+  var SHOWN = 3;
   function setup(deckId, btnId){
     var deck = document.getElementById(deckId), btn = document.getElementById(btnId);
     if(!deck || !btn) return;
