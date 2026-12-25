@@ -86,7 +86,12 @@ permalink: /team/
 </div>
 {% endif %}
 
-## <span class="i18n-en">Alumni</span><span class="i18n-ko">졸업생</span>
+<details class="alumni-toggle">
+<summary markdown="0">
+<h2><span class="i18n-en">Alumni</span><span class="i18n-ko">졸업생</span></h2>
+<span class="alumni-action"><span class="when-closed"><span class="i18n-en">Show</span><span class="i18n-ko">펼쳐 보기</span></span><span class="when-open"><span class="i18n-en">Hide</span><span class="i18n-ko">접기</span></span></span>
+<svg class="alumni-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</summary>
 
 {% assign number_printed = 0 %}
 {% for member in site.data.alumni_members %}
@@ -117,3 +122,5 @@ permalink: /team/
 {% if even_odd == 1 %}
 </div>
 {% endif %}
+
+</details>
