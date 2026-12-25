@@ -8,6 +8,13 @@ permalink: /others/
 
 <!-- # Project, Awards, Seminars, and Professional Services -->
 
+## <span class="i18n-en">Conference Deadlines</span><span class="i18n-ko">학회 논문 마감일</span>
+{: #deadlines style="scroll-margin-top: 70px"}
+
+{::nomarkdown}
+{% include deadlines.html %}
+{:/nomarkdown}
+
 ## <span class="i18n-en">Project</span><span class="i18n-ko">프로젝트</span>
 
 <div style="text-align: justify;">
