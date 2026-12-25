@@ -106,7 +106,7 @@ firstp {
 #gridid .row { margin-bottom: 24px; }
 
 
-/* Collapsible lists: Team alumni, Others conference lists (same colors as the footer banner) */
+/* Collapsible lists: conference deadlines (same colors as the footer banner) */
 .alumni-toggle {
   --at-text: #555;
   --at-bg: #f5f5f5;
@@ -157,7 +157,7 @@ html[data-theme="dark"] .alumni-toggle > summary h3 { margin: 0; color: var(--at
 }
 .alumni-toggle[open] .alumni-arrow { transform: rotate(180deg); }
 
-/* Others submenu */
+/* Navbar submenus (Team, Others) */
 .navbar-nav .dropdown-menu > li > a { padding-top: 9px; padding-bottom: 9px; }
 .navbar-nav .dropdown-menu > li > a:hover,
 .navbar-nav .dropdown-menu > li > a:focus { background-color: #f3e8ff; color: #5b21b6; }
@@ -175,6 +175,9 @@ html[data-theme="dark"] .navbar-nav .dropdown-menu > li > a:focus { background-c
 /* Keep the menu on one row on tablets and small laptops */
 @media (min-width: 768px) and (max-width: 1199px) {
   .navbar-nav > li > a { padding-left: 6px; padding-right: 6px; }
+}
+@media (min-width: 768px) and (max-width: 900px) {
+  .navbar-nav > li > a { padding-left: 4px; padding-right: 4px; font-size: 14px; }
 }
 
 /* Research: /research page (area colors come from _data/research.yml) */
