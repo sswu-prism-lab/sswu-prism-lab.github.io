@@ -157,13 +157,24 @@ html[data-theme="dark"] .alumni-toggle > summary h3 { margin: 0; color: var(--at
 }
 .alumni-toggle[open] .alumni-arrow { transform: rotate(180deg); }
 
-/* Others: rules that set Deadlines and Playground apart */
-.others-rule { margin: 40px 0; border-top: 1px solid #ccc; }
-html[data-theme="dark"] .others-rule { border-top-color: var(--border); }
+/* Others submenu */
+.navbar-nav .dropdown-menu > li > a { padding-top: 9px; padding-bottom: 9px; }
+.navbar-nav .dropdown-menu > li > a:hover,
+.navbar-nav .dropdown-menu > li > a:focus { background-color: #f3e8ff; color: #5b21b6; }
+html[data-theme="dark"] .navbar-nav .dropdown-menu > li > a:hover,
+html[data-theme="dark"] .navbar-nav .dropdown-menu > li > a:focus { background-color: #2a2440; color: #b79cf0; }
+/* Phones: let the opened menu use the whole screen height instead of 340px */
+@media (max-width: 767px) {
+  .navbar-fixed-top .navbar-collapse { max-height: calc(100vh - 50px); }
+}
+/* With a mouse, open on hover as well as on click */
+@media (min-width: 768px) and (hover: hover) {
+  .navbar-nav > .dropdown:hover > .dropdown-menu { display: block; }
+}
 
 /* Keep the menu on one row on tablets and small laptops */
 @media (min-width: 768px) and (max-width: 1199px) {
-  .navbar-nav > li > a { padding-left: 7px; padding-right: 7px; }
+  .navbar-nav > li > a { padding-left: 6px; padding-right: 6px; }
 }
 
 /* Research: /research page (area colors come from _data/research.yml) */
