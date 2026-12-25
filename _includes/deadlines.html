@@ -15,18 +15,24 @@
   <div id="deadlines-sections">
 
     <div class="deadlines-section" id="deadlines-section-upcoming">
-      <h2 class="deadlines-section-title"><span class="i18n-en">Open for Submission</span><span class="i18n-ko">제출 접수 중</span></h2>
+      <h3 class="deadlines-section-title"><span class="i18n-en">Open for Submission</span><span class="i18n-ko">제출 접수 중</span></h3>
       <div class="deadlines-grid" id="deadlines-grid-upcoming"></div>
     </div>
 
     <div class="deadlines-section" id="deadlines-section-ongoing">
-      <h2 class="deadlines-section-title"><span class="i18n-en">Awaiting Conferences</span><span class="i18n-ko">학회 대기 중</span></h2>
+      <h3 class="deadlines-section-title"><span class="i18n-en">Awaiting Conferences</span><span class="i18n-ko">학회 대기 중</span></h3>
       <div class="deadlines-grid" id="deadlines-grid-ongoing"></div>
     </div>
 
     <div class="deadlines-section" id="deadlines-section-past">
-      <h2 class="deadlines-section-title"><span class="i18n-en">Completed Conferences</span><span class="i18n-ko">종료된 학회</span></h2>
-      <div class="deadlines-grid" id="deadlines-grid-past"></div>
+      <details class="alumni-toggle">
+        <summary>
+          <h3><span class="i18n-en">Completed Conferences</span><span class="i18n-ko">종료된 학회</span></h3>
+          <span class="alumni-action"><span class="when-closed"><span class="i18n-en">Show</span><span class="i18n-ko">펼쳐 보기</span></span><span class="when-open"><span class="i18n-en">Hide</span><span class="i18n-ko">접기</span></span></span>
+          <svg class="alumni-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="deadlines-grid" id="deadlines-grid-past"></div>
+      </details>
     </div>
 
   </div>
@@ -94,7 +100,7 @@
 }
 
 .deadlines-updated {
-  font-size: 13px;
+  font-size: 16px;
   color: #7c7c7c;
   margin-bottom: 16px;
 }
@@ -111,7 +117,7 @@
   border: 1px solid var(--prism-purple-border);
   background: #fff;
   color: var(--prism-purple);
-  font-size: 13px;
+  font-size: 15px;
   cursor: pointer;
   transition: all 0.15s ease;
 }
@@ -125,8 +131,8 @@
 }
 
 .deadlines-section-title {
-  font-size: 20px;
-  font-weight: 600;
+  font-size: 28px;
+  font-weight: 400;
   color: var(--prism-purple);
   margin: 32px 0 16px;
   padding-bottom: 8px;
@@ -146,7 +152,7 @@
   border-radius: 999px;
   background: #fef3c7;
   color: #92400e;
-  font-size: 11px;
+  font-size: 13px;
   vertical-align: middle;
 }
 
@@ -201,7 +207,7 @@
 
 .deadlines-card-title {
   margin: 0 0 6px 0;
-  font-size: 19px;
+  font-size: 20px;
 }
 .deadlines-card-title a {
   color: var(--prism-purple);
@@ -219,7 +225,7 @@
   border-radius: 999px;
   background: #f3e8ff;      /* 기본값(fallback) - 아래 태그별 규칙이 없으면 이 색이 적용됨 */
   color: var(--prism-purple);
-  font-size: 11px;
+  font-size: 13px;
   vertical-align: middle;
 }
 
@@ -234,13 +240,13 @@
 .deadlines-tag-STAT { background: #fef3c7; color: #a16207; }  /* 황금색 */
 
 .deadlines-fullname {
-  font-size: 13px;
+  font-size: 16px;
   color: #555;
   margin-bottom: 8px;
 }
 
 .deadlines-meta {
-  font-size: 13px;
+  font-size: 16px;
   color: #666;
   margin: 2px 0;
 }
@@ -258,18 +264,18 @@
 }
 .deadlines-num {
   display: block;
-  font-size: 20px;
+  font-size: 22px;
   font-weight: bold;
   color: var(--prism-purple);
 }
 .deadlines-label {
-  font-size: 11px;
+  font-size: 14px;
   color: #999;
 }
 
 .deadlines-local-time {
   margin-top: 10px;
-  font-size: 12px;
+  font-size: 15px;
   color: #888;
 }
 
@@ -294,7 +300,7 @@
 .deadlines-visit-btn {
   display: inline-block;
   margin-top: 10px;
-  font-size: 12px;
+  font-size: 15px;
   color: var(--prism-purple);
   text-decoration: none;
   font-weight: 600;
