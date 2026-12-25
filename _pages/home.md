@@ -150,6 +150,8 @@ Our research addresses fundamental problems in developing theoretically sound re
 
 </div>
 
+{% include research-cards.html %}
+
 <!-- **We are looking for passionate new PhD/Master students to join the team!** -->
 
 <figure class="fifth">
