@@ -106,7 +106,7 @@ firstp {
 #gridid .row { margin-bottom: 24px; }
 
 
-/* Team: collapsible alumni list (same colors as the footer banner) */
+/* Collapsible lists: Team alumni, Others completed conferences (same colors as the footer banner) */
 .alumni-toggle {
   --at-text: #555;
   --at-bg: #f5f5f5;
@@ -138,7 +138,9 @@ html[data-theme="dark"] .alumni-toggle {
 .alumni-toggle > summary:focus-visible { outline: 3px solid var(--at-text); outline-offset: 2px; }
 .alumni-toggle[open] > summary { margin-bottom: 20px; }
 .alumni-toggle > summary h2,
-html[data-theme="dark"] .alumni-toggle > summary h2 { margin: 0; color: var(--at-text); }
+.alumni-toggle > summary h3,
+html[data-theme="dark"] .alumni-toggle > summary h2,
+html[data-theme="dark"] .alumni-toggle > summary h3 { margin: 0; color: var(--at-text); }
 .alumni-action { margin-left: auto; font-size: 15px; font-weight: 600; white-space: nowrap; }
 .alumni-toggle[open] .when-closed,
 .alumni-toggle:not([open]) .when-open { display: none; }
