@@ -91,6 +91,7 @@
     - "Change-Decomposed Dual-Decoder"
     - "SPRIG"
     - "Cancer of Unknown Primary"
+    - "CHORUS"
 
 - id: health
   color: "#46788E"
