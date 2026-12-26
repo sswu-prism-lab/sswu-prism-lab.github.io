@@ -82,8 +82,8 @@ MANUAL_ENTRIES = [
       "full_name": "International Conference of the IEEE Engineering in Medicine and Biology Society",
       "link": "https://embc.embs.org/2027/welcome/",
       "date": "July 11 - July 15, 2027",
-      "place": "Singapore",
-      "deadline_utc": "TBD",
+      "place": "Suntec Singapore Convention & Exhibition Centre, Singapore",
+      "deadline_utc": "2027-01-25T11:59:59Z",  # Full paper: 1월 24일 23:59 AoE (KST 1월 25일 20:59)
       "conf_end_utc": "2027-07-15T23:59:59Z",
       "tag": "BIO"
     },
