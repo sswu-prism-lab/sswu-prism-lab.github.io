@@ -17,7 +17,7 @@
   venue: "Proc. 43rd Conference on Uncertainty in Artificial Intelligence (UAI2027)"
   type: conf
   status: preparing
-- title: "How Much Noise? Valid Inference for Nonlinear Impulse Responses with Denoising Score Matching"
+- title: "Good RMSE, Bad Intervals: Tuning Debiasing Weights for Nonlinear Impulse Responses"
   authors: "Y. Kwon & W. Ko†"
   venue: "Proc. 36th International Joint Conference on Artificial Intelligence (IJCAI2027)"
   type: conf
@@ -31,6 +31,11 @@
   authors: "C. Lee, J. Kang†, & W. Ko†"
   venue: "Proc. 36th International Joint Conference on Artificial Intelligence (IJCAI2027)"
   type: conf
+  status: preparing
+- title: "CHORUS: Characterizing Hyperedges of Regions for Understanding Schizophrenia with HGNN"
+  authors: "E. Jeong, C. Lee, & W. Ko†"
+  venue: "IEEE Access"
+  type: journal
   status: preparing
 - title: "RCRC-Net: Reconstruction-Calibrated Route Conformal Networks for Reliable Arrival-Time Bounds from Public Traffic Data"
   authors: "C. Lee, J. Kang†, & W. Ko†"
