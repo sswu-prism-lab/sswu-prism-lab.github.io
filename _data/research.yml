@@ -89,7 +89,7 @@
     - "ENGINE"
     - "Spatio-Genomic Multi-Scale"
     - "Change-Decomposed Dual-Decoder"
-    - "Dynamic Region-Gene Interaction"
+    - "SPRIG"
     - "Cancer of Unknown Primary"
 
 - id: health
