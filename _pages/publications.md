@@ -12,7 +12,7 @@ permalink: /publications/
 
 ## <span class="i18n-en">Highlights</span><span class="i18n-ko">주요 논문</span>
 
-**<span class="i18n-en">At the end of this page, you can find the [full list of publications, proceedings, and patents](#publications-and-proceedings).</span><span class="i18n-ko">이 페이지 하단에서 [논문·학술대회 논문·특허 전체 목록](#publications-and-proceedings)을 확인할 수 있습니다.</span>**
+**<span class="i18n-en">At the end of this page, you can find the [full list of publications, proceedings, domestic papers, and patents](#publications-and-proceedings).</span><span class="i18n-ko">이 페이지 하단에서 [국제 논문·국내 논문·특허 전체 목록](#publications-and-proceedings)을 확인할 수 있습니다.</span>**
 
 {% assign number_printed = 0 %}
 {% for publi in site.data.publist %}
@@ -52,7 +52,7 @@ permalink: /publications/
 
 <p> &nbsp; </p>
 
-## <span class="i18n-en">Publications and Proceedings</span><span class="i18n-ko">논문 및 학술대회 논문</span>
+## <span class="i18n-en">International Publications and Proceedings</span><span class="i18n-ko">국제 논문 및 학술대회 논문</span>
 {: #publications-and-proceedings}
 
 {% for publi in site.data.publist %}
@@ -61,6 +61,19 @@ permalink: /publications/
   <strong>{{ publi.title }}</strong> <br />
   <em>{{ publi.authors | replace: "*", "&#42;" }} </em><br />
   <a href="{{ publi.link.url }}">{{ publi.link.display }}</a>
+</div>
+
+{% endfor %}
+
+## <span class="i18n-en">Domestic Papers</span><span class="i18n-ko">국내 논문</span>
+{: #domestic-papers}
+
+{% for publi in site.data.domestic_publist %}
+
+<div style="margin-bottom: 15px;">
+  <strong>{{ publi.title }}</strong> <br />
+  <em>{{ publi.authors | replace: "*", "&#42;" }} </em><br />
+  {% if publi.link %}<a href="{{ publi.link }}">{{ publi.venue }}</a>{% else %}{{ publi.venue }}{% endif %}
 </div>
 
 {% endfor %}
