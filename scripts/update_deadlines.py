@@ -120,6 +120,16 @@ MANUAL_ENTRIES = [
     # },
 ]
 
+# ---------------------------------------------------------------------------
+# 4) ccfddl에 해당 연도는 있지만 마감일이 아직 TBD인 학회의 마감일 보충.
+#    ccfddl에 실제 마감일이 올라오면 그 값이 우선하고, 여기 적은 값은 쓰이지 않습니다.
+# ---------------------------------------------------------------------------
+DEADLINE_FALLBACKS = {
+    # (title, year): (마감 시각, 타임존)
+    # https://cognitivesciencesociety.org/submissions/ : 2월 1일 자정(UTC-11)
+    ("CogSci", 2027): ("2027-02-01 23:59:59", "UTC-11"),
+}
+
 ALLCONF_URL = (
     "https://raw.githubusercontent.com/ccfddl/ccfddl.github.io/"
     "page/conference/allconf.yml"
@@ -184,7 +194,7 @@ def to_utc_iso(deadline_str: str, tz_str: str) -> str | None:
     return utc_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def pick_latest_upcoming_conf(confs: list) -> dict | None:
+def pick_latest_upcoming_conf(confs: list, title: str = "") -> dict | None:
     """confs(연도별 목록) 중 '가장 이른 미래 마감일'을 가진 연도를 고른다.
     모든 마감일이 지났다면 가장 최근(과거) 것을 반환."""
     now_utc = datetime.now(timezone.utc)
@@ -199,6 +209,9 @@ def pick_latest_upcoming_conf(confs: list) -> dict | None:
         last_entry = timeline[-1]
         deadline_raw = last_entry.get("deadline")
         tz = c.get("timezone", "UTC+0")
+        fallback = DEADLINE_FALLBACKS.get((title, c.get("year")))
+        if fallback and str(deadline_raw or "TBD").strip().upper() == "TBD":
+            deadline_raw, tz = fallback
         utc_iso = to_utc_iso(deadline_raw, tz)
         if not utc_iso:
             continue
@@ -320,7 +333,7 @@ def normalize_tags(tag) -> list:
 def build_entry(title: str, conf: dict, tag) -> dict | None:
     """ccfddl 스키마의 conf 객체(title/description/confs...) 하나를 사이트용 항목으로 변환."""
     confs_list = conf.get("confs") or []
-    picked = pick_latest_upcoming_conf(confs_list)
+    picked = pick_latest_upcoming_conf(confs_list, title)
     if not picked:
         print(f"  ! '{title}' 에 유효한 마감일 정보가 없음")
         return None
