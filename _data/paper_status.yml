@@ -8,7 +8,7 @@
   type: journal
   status: preparing
 - title: "Learning the Direction of Circulation: Minimax Rates under Unknown Environments"
-  authors: "W. Ko†"
+  authors: "C. Lee & W. Ko†"
   venue: "Proc. 40th Annual Conference on Learning Theory (COLT2027)"
   type: conf
   status: preparing
@@ -23,7 +23,7 @@
   type: conf
   status: preparing
 - title: "What Better Process Rewards Cannot Fix: Common Failures in Path Pruning with Small Neural Networks"
-  authors: "W. Ko†"
+  authors: "E. Jeong, C. Lee, Y. Kim, & W. Ko†"
   venue: "Proc. 44th International Conference on Machine Learning (ICML2027)"
   type: conf
   status: preparing
