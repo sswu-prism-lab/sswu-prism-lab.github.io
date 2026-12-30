@@ -1,20 +1,10 @@
 # _data/deadlines.yml
 # 이 파일은 scripts/update_deadlines.py 에 의해 자동으로 생성됩니다.
-# 마지막 자동 갱신: 2026-12-29 23:23 UTC
+# 마지막 자동 갱신: 2026-12-30 06:06 UTC
 # 수동으로 편집한 내용은 다음 자동 실행 때 덮어써질 수 있습니다.
 
 updated: '2026-12-30'
 conferences:
-- name: CogSci
-  full_name: Annual Meeting of the Cognitive Science Society
-  link: https://cognitivesciencesociety.org/cogsci-2026/
-  date: July 23-25, 2026
-  place: Rio de Janeiro, Brazil (Hybrid)
-  deadline_utc: '2026-02-03T11:59:59Z'
-  conf_end_utc: '2026-07-25T23:59:59Z'
-  tag:
-  - MX
-  - AI
 - name: ECCV
   full_name: European Conference on Computer Vision
   link: https://eccv.ecva.net/
@@ -238,6 +228,16 @@ conferences:
   conf_end_utc: '2027-07-02T23:59:59Z'
   tag:
   - ML
+- name: CogSci
+  full_name: Annual Meeting of the Cognitive Science Society
+  link: https://cognitivesciencesociety.org/cogsci-2027/
+  date: July 28-31, 2027
+  place: Euskalduna Bilbao Convention Centre, Bilbao, Spain
+  deadline_utc: '2027-02-02T10:59:59Z'
+  conf_end_utc: '2027-07-31T23:59:59Z'
+  tag:
+  - MX
+  - AI
 - name: MICCAI
   full_name: International Conference on Medical Image Computing and Computer Assisted
     Intervention
