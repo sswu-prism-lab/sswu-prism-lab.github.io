@@ -71,7 +71,7 @@
               <dt><span class="i18n-en">Acceptance</span><span class="i18n-ko">채택률</span>{% if info.rate %} ({{ info.year }}){% endif %}</dt>
               <dd>
                 {% if info.rate %}
-                <a href="{{ info.source }}" target="_blank" rel="noopener" title="{{ info.accepted }} / {{ info.submitted }}">{{ info.rate }}%</a>
+                <a href="{{ info.source }}" target="_blank" rel="noopener"{% if info.submitted %} title="{{ info.accepted }} / {{ info.submitted }}"{% endif %}>{{ info.rate }}%</a>
                 {% if info.scope_en %}<span class="deadlines-info-sub"><span class="i18n-en">{{ info.scope_en }}</span><span class="i18n-ko">{{ info.scope_ko }}</span></span>{% endif %}
                 {% else %}–{% endif %}
               </dd>

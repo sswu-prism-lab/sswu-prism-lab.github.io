@@ -107,6 +107,18 @@ MANUAL_ENTRIES = [
      "conf_end_utc": "2027-05-14T23:59:59Z",
      "tag": ["CV", "AI"]
    },
+   {
+     "name": "MIDL",
+     "full_name": "International Conference on Medical Imaging with Deep Learning",
+     "link": "https://2027.midl.io/",
+     "date": "July 14 - July 16, 2027",
+     "place": "Faculty of Engineering, University of Porto, Porto, Portugal",
+     # https://2027.midl.io/important-dates
+     # Full paper: 12월 11일 23:59 AoE (KST 12월 12일 20:59, 12월 4일에서 연장됨). Short paper 마감은 아직 TBD
+     "deadline_utc": "2026-12-12T11:59:59Z",
+     "conf_end_utc": "2027-07-16T23:59:59Z",
+     "tag": ["BIO", "AI"]
+   },
     # 예시:
     # {
     #     "name": "IEEE BCI",
