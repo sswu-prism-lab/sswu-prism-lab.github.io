@@ -1,6 +1,7 @@
 # 연구 분야. /research 페이지가 이 파일을 사용합니다.
 # papers: 논문 제목의 일부. publist.yml(게재)에서 먼저 찾고, 없으면 paper_status.yml(진행 중)에서 찾습니다.
 #         논문이 게재되어 publist.yml 로 옮겨지면 여기는 고치지 않아도 자동으로 바뀝니다.
+#         아직 논문이 없는 분야는 papers 를 빼면 "관련 논문" 목록이 표시되지 않습니다.
 - id: ml
   color: "#8272BD"
   title: "Machine and Deep Learning"
@@ -119,3 +120,25 @@
     - "Fine-grained Temporal Attention Network"
     - "An Interpretable Dynamic Ensemble Selection"
     - "Latent Representation of Single-Channel EEG"
+
+- id: twin
+  color: "#B56576"
+  title: "Digital Brain Twins and Disease Ontology"
+  title_ko: "디지털 브레인 트윈·질병 온톨로지"
+  short: "Virtual brains and organized disease knowledge, grounded in systems science"
+  short_ko: "시스템 과학에 기반한 가상 뇌 모델과 질환 지식 체계"
+  desc: "The brain is a system of many interacting parts, so a disease is hard to explain by looking at any one part alone. Starting in 2027, we take a systems science view to build digital brain twins, which are virtual models fitted to each person, and a disease ontology, which organizes knowledge about diseases in a form that computers can use."
+  desc_ko: "뇌는 수많은 요소가 서로 영향을 주고받는 시스템이므로, 한 요소만 들여다봐서는 질환을 설명하기 어렵습니다. 우리는 2027년부터 시스템 과학의 관점에서 개인별 가상 뇌 모델인 디지털 브레인 트윈과, 질환에 관한 지식을 컴퓨터가 활용할 수 있는 형태로 체계화한 질병 온톨로지를 구축하고자 합니다."
+  topics:
+    - title: "Systems science"
+      title_ko: "시스템 과학"
+      text: "Proteins, brain networks, and behavior affect one another in feedback loops. We aim to model these loops and trace how one change spreads over time."
+      text_ko: "단백질, 뇌 네트워크, 행동은 서로 영향을 주고받는 피드백 고리를 이룹니다. 이 고리를 동적 모델로 표현하여 하나의 변화가 시간에 따라 어떻게 퍼져 나가는지 밝히고자 합니다."
+    - title: "Digital brain twin"
+      title_ko: "디지털 브레인 트윈"
+      text: "We aim to fit a virtual brain to one person’s MRI, EEG, and genomic data and update it as new data arrive, so that the course of a disease and the effect of a treatment can be simulated first."
+      text_ko: "한 사람의 MRI, EEG, 유전체 데이터에 맞춘 가상 뇌를 만들고 새 데이터가 쌓일 때마다 갱신하여, 질환의 경과와 치료 효과를 미리 시뮬레이션하고자 합니다."
+    - title: "Disease ontology"
+      title_ko: "질병 온톨로지"
+      text: "We aim to define diseases, symptoms, brain regions, and genes as concepts with explicit relations, so that records, images, and papers that use different names can be read together."
+      text_ko: "질환, 증상, 뇌 영역, 유전자를 개념으로 정의하고 그 관계를 명시하여, 서로 다른 이름을 쓰는 의무기록, 영상, 논문을 하나로 연결하고자 합니다."

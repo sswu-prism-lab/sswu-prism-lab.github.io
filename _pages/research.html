@@ -1,7 +1,7 @@
 ---
 title: "PRISM Lab - Research"
 layout: research
-excerpt: "PRISM Lab: research interests in machine learning, biosignals, neuroimaging and genomics, and trustworthy healthcare AI."
+excerpt: "PRISM Lab: research interests in machine learning, biosignals, neuroimaging and genomics, trustworthy healthcare AI, and digital brain twins."
 sitemap: false
 permalink: /research/
 ---
@@ -24,6 +24,7 @@ permalink: /research/
     </div>
     {% endfor %}
   </div>
+  {% if area.papers %}
   <h3 class="ra-papers-title"><span class="i18n-en">Selected papers</span><span class="i18n-ko">관련 논문</span></h3>
   <ul class="ra-papers">
     {% for key in area.papers %}
@@ -38,5 +39,6 @@ permalink: /research/
     {% endif %}
     {% endfor %}
   </ul>
+  {% endif %}
 </section>
 {% endfor %}
