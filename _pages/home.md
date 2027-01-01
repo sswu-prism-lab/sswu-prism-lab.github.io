@@ -111,7 +111,6 @@ Our research addresses fundamental problems in developing theoretically sound re
         <li data-target="#carousel" data-slide-to="3"></li>
         <li data-target="#carousel" data-slide-to="4"></li>
         <li data-target="#carousel" data-slide-to="5"></li>
-        <li data-target="#carousel" data-slide-to="6"></li>
     </ol>
 
     <!-- Items -->
@@ -127,9 +126,6 @@ Our research addresses fundamental problems in developing theoretically sound re
         </div>
         <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide9.png" alt="Slide 9" />
-        </div>
-        <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide2.png" alt="Slide 2" />
         </div>
         <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider/slide8.png" alt="Slide 8" />
