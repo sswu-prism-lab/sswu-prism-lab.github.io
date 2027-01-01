@@ -70,35 +70,43 @@ html[data-theme="dark"] .logo-dark { display: inline; }
   <p style="margin-bottom: 0;"><span class="i18n-en">If you are interested, please contact </span><span class="i18n-ko">관심이 있으시면 </span><a href="mailto:wjko@sungshin.ac.kr" class="rainbow-link">Prof. Wonjun Ko</a><span class="i18n-ko">에게 연락해 주세요</span>😄</p>
 </div>
 
-#### <span class="i18n-en">We are Pattern Recognition and Intelligent System Modeling Lab!</span><span class="i18n-ko">우리는 패턴 인식 및 지능형 시스템 모델링 연구실입니다!</span>
+#### <span class="i18n-en">We are the Pattern Recognition and Intelligent System Modeling Lab!</span><span class="i18n-ko">우리는 패턴 인식 및 지능형 시스템 모델링 연구실입니다!</span>
 
 <div style="text-align: justify;">
 
 <div class="i18n-en" markdown="1">
 
-In recent years, machine learning and deep learning frameworks have become de facto standards in diverse fields, e.g., computer vision, natural language processing, and healthcare, thanks to their unprecedented caliber in data representation. Inter alia, biomedical tasks performed by experts are time-consuming and expensive per se; hence many pioneering studies tried to revolutionize the domain of biomedical artificial intelligence by enjoying the recent advancements of machine learning and deep learning. Nevertheless, room for improvement still exists, especially in the data-oriented viewpoint. 
+Machine learning and deep learning have become the standard in many fields, including computer vision and natural language processing. Biomedical data, however, are noisy and scarce, and expert labels are slow and costly to obtain, so existing methods cannot simply be applied as they are.
 
-Our research addresses fundamental problems in developing theoretically sound representation learning algorithms and frameworks for various data modalities such as image, signal, graph, and table in the biomedical artificial intelligence field.
+From a data-oriented viewpoint, we develop theoretically sound representation learning algorithms and frameworks that reflect the distribution and structure of biomedical images, signals, graphs, tables, and text. We further aim to understand the brain and its diseases as a system of many interacting parts. Our current research interests are as follows.
 
-- We aim to develop novel linear representation methods and deep neural network structures in the data-oriented perspective by considering distributional properties of given data.
+- **Machine and Deep Learning:** We develop label-efficient algorithms and deep neural network structures grounded in the principles of Bayesian statistics, geometry, topology, and physics.
 
-- We aim to devise novel machine learning and deep learning algorithms and methods, grounded in the principles of Bayesian statistics, topology, and physics.
+- **Biosignals and Brain–Computer Interface:** We read intention, sleep, fatigue, and signs of brain disease from electroencephalography (EEG), with models that carry over to new users.
 
-- We aim to propose biomedical artificial intelligence frameworks for biosignal (e.g., electroencephalogram) processing, neuroimaging (e.g., structural/functional magnetic resonance imaging) analysis, and data mining which can integrate multiple modalities (e.g., gene and neuroimaging).
+- **Neuroimaging and Genomics:** We integrate brain images and genomic data to learn patterns of disease and support the diagnosis of neurodegenerative disease and cancer.
+
+- **Trustworthy Healthcare AI:** We aim for models that present the reasons for each prediction along with its uncertainty, so that clinicians can rely on them.
+
+- **Digital Brain Twins and Disease Ontology:** Grounded in systems science, we aim to build personalized virtual brains that simulate disease progression and treatment response, and an ontology that links genes, brain regions, symptoms, and diseases.
 
 </div>
 
 <div class="i18n-ko" markdown="1">
 
-최근 머신러닝과 딥러닝 프레임워크는 뛰어난 데이터 표현 능력 덕분에 컴퓨터 비전, 자연어 처리, 헬스케어 등 다양한 분야에서 사실상의 표준으로 자리 잡았습니다. 특히 전문가가 수행하는 생체의학 과제는 그 자체로 많은 시간과 비용이 소요되며, 이에 따라 여러 선구적인 연구들이 머신러닝과 딥러닝의 최근 발전을 활용하여 생체의학 인공지능 분야에 혁신을 일으키고자 하였습니다. 그럼에도 불구하고, 특히 데이터 중심의 관점에서 여전히 개선의 여지가 남아 있습니다. 
+머신러닝과 딥러닝은 컴퓨터 비전과 자연어 처리를 비롯한 여러 분야에서 표준으로 자리 잡았습니다. 그러나 생체의학 데이터는 잡음이 많고 양이 적으며, 전문가의 레이블을 얻는 데에도 많은 시간과 비용이 들어 기존 방법을 그대로 적용하기 어렵습니다.
 
-우리 연구는 생체의학 인공지능 분야에서 이미지, 신호, 그래프, 테이블 등 다양한 데이터 양식에 대해 이론적으로 견고한 표현 학습 알고리즘과 프레임워크를 개발하는 근본적인 문제를 다룹니다.
+우리는 데이터 중심의 관점에서 이미지, 신호, 그래프, 테이블, 텍스트 등 다양한 양식의 생체의학 데이터를 다루며, 그 분포와 구조를 반영하여 이론적으로 견고한 표현 학습 알고리즘과 프레임워크를 개발합니다. 나아가 뇌와 질환을 수많은 요소가 상호작용하는 하나의 시스템으로 이해하고자 합니다. 현재 연구 관심 분야는 다음과 같습니다.
 
-- 주어진 데이터의 분포적 특성을 고려하여, 데이터 중심의 관점에서 새로운 선형 표현 기법과 심층 신경망 구조를 개발하고자 합니다.
+- **머신러닝·딥러닝:** 베이지안 통계, 기하학, 위상수학, 물리학의 원리에 기반하여, 적은 레이블로도 학습할 수 있는 알고리즘과 심층 신경망 구조를 개발합니다.
 
-- 베이지안 통계, 위상수학, 물리학의 원리에 기반한 새로운 머신러닝 및 딥러닝 알고리즘과 기법을 고안하고자 합니다.
+- **생체신호·뇌–컴퓨터 인터페이스:** 뇌전도(EEG)에서 의도, 수면 상태, 피로도, 뇌 질환의 징후를 읽어 내고, 새로운 사용자에게도 잘 작동하는 모델을 연구합니다.
 
-- 생체신호(예: 뇌전도) 처리, 신경영상(예: 구조적/기능적 자기공명영상) 분석, 그리고 다중 양식(예: 유전자 및 신경영상)을 통합할 수 있는 데이터 마이닝을 위한 생체의학 인공지능 프레임워크를 제안하고자 합니다.
+- **신경영상·유전체:** 뇌 영상과 유전체 데이터를 통합하여 질환의 패턴을 학습하고, 신경퇴행성 질환과 암의 진단을 돕고자 합니다.
+
+- **신뢰할 수 있는 헬스케어 인공지능:** 예측의 근거와 불확실성을 함께 제시하여, 의료진이 믿고 활용할 수 있는 모델을 지향합니다.
+
+- **디지털 브레인 트윈·질병 온톨로지:** 시스템 과학에 기반하여, 질환의 경과와 치료 반응을 시뮬레이션하는 개인별 가상 뇌를 만들고, 유전자, 뇌 영역, 증상, 질환의 관계를 체계화한 온톨로지를 구축하고자 합니다.
 
 </div>
 
